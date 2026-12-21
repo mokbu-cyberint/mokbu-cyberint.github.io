@@ -1,1 +1,122 @@
 
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Guides — MOKBU Cyber Intelligence</title>
+<meta name="description" content="Free guides from MOKBU Cyber Intelligence.">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="icon" href="/images/favicon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#101010', paper: '#F1EFE8', signal: '#FF5852', deepred: '#A62323',
+          charcoal: '#171716', beige: '#E8E3D9', lgray: '#D3CFC5', dgray: '#3D3935',
+          wgray: '#BCB6AC', graphite: '#28221F',
+        },
+        fontFamily: {
+          sans: ['Barlow', 'sans-serif'],
+          condensed: ['"Barlow Condensed"', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'monospace'],
+        },
+      },
+    },
+  };
+</script>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="bg-ink">
+
+<!-- ========================= HEADER ========================= -->
+<header class="bg-ink text-paper sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-6 md:px-10 h-20 flex items-center justify-between">
+    <a href="/" class="flex items-center gap-3 shrink-0">
+      <img src="/images/logo-96.png" alt="MOKBU" width="40" height="40" class="w-10 h-10">
+      <span class="leading-tight">
+        <span class="wordmark block text-2xl tracking-wide">MOKBU</span>
+        <span class="block text-[10px] font-semibold tracking-[0.2em] text-lgray -mt-1">CYBER INTELLIGENCE</span>
+      </span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-8 font-mono text-xs font-medium tracking-wide uppercase">
+      <a href="/#about" class="hover:text-signal transition-colors">About Us</a>
+      <a href="/#services" class="hover:text-signal transition-colors">Services</a>
+      <a href="/#how-we-work" class="hover:text-signal transition-colors">How We Work</a>
+      <a href="/#contact" class="hover:text-signal transition-colors">Contact</a>
+    </nav>
+
+    <a href="/#contact" class="hidden md:inline-block bg-signal text-ink font-mono text-xs font-semibold tracking-wide uppercase px-5 py-3 hover:bg-paper transition-colors">
+      Request a Consultation <span aria-hidden="true">↗</span>
+    </a>
+
+    <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu" class="md:hidden menu-icon w-8 h-6 relative">
+      <span class="bar bar-top absolute left-0 top-0 w-8 h-0.5 bg-paper"></span>
+      <span class="bar bar-mid absolute left-0 top-1/2 -translate-y-1/2 w-8 h-0.5 bg-paper"></span>
+      <span class="bar bar-bottom absolute left-0 bottom-0 w-8 h-0.5 bg-paper"></span>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="md:hidden border-t border-charcoal">
+    <nav class="flex flex-col font-mono text-sm uppercase tracking-wide px-6 py-4 gap-4">
+      <a href="/#about" class="hover:text-signal">About Us</a>
+      <a href="/#services" class="hover:text-signal">Services</a>
+      <a href="/#how-we-work" class="hover:text-signal">How We Work</a>
+      <a href="/#contact" class="hover:text-signal">Contact</a>
+      <a href="/#contact" class="bg-signal text-ink text-center px-5 py-3 font-semibold">Request a Consultation</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ========================= FREE GUIDES ========================= -->
+<main class="bg-ink text-paper py-20 md:py-28 min-h-[60vh]">
+  <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <h1 class="font-sans font-bold text-4xl md:text-5xl lg:text-6xl uppercase leading-[1.05] mb-12">Free Guides<span class="text-signal">.</span></h1>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="bg-charcoal p-6 md:p-7 flex flex-col">
+        <h2 class="font-sans font-bold uppercase text-lg mb-6">Scam Check Guide</h2>
+        <a href="/guides/scam-check-guide.pdf"
+           class="mt-auto inline-block bg-signal text-ink font-mono text-xs font-semibold uppercase tracking-wide px-5 py-3 text-center hover:bg-paper transition-colors">
+          Download PDF
+        </a>
+      </article>
+    </div>
+  </div>
+</main>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="bg-ink text-lgray">
+  <div class="max-w-7xl mx-auto px-6 md:px-10 py-14 grid gap-10 md:grid-cols-[auto_1fr] md:items-start">
+    <a href="/" class="flex items-center gap-3">
+      <img src="/images/logo-64.png" alt="MOKBU" width="32" height="32" class="w-8 h-8">
+      <span class="leading-tight">
+        <span class="wordmark block text-xl text-paper">MOKBU</span>
+        <span class="block text-[9px] font-semibold tracking-[0.2em] text-lgray -mt-1">CYBER INTELLIGENCE</span>
+      </span>
+    </a>
+
+    <div class="flex flex-col md:flex-row md:items-center md:justify-end gap-4 md:gap-8 font-mono text-xs uppercase tracking-wide">
+      <a href="/privacy/" class="hover:text-signal">Privacy</a>
+      <a href="/terms/" class="hover:text-signal">Terms</a>
+      <a href="/guides/" class="hover:text-signal">Free Guides</a>
+      <span>EN / ES</span>
+    </div>
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 md:px-10 pb-10 flex flex-col md:flex-row md:items-center md:justify-between gap-3 text-xs border-t border-charcoal pt-6">
+    <p class="font-mono">© 2026 MOKBU Cyber Intelligence.</p>
+    <p class="max-w-2xl md:text-right">MOKBU provides intelligence and investigative services based on open sources and technical analysis. Reports are not legal advice.</p>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
