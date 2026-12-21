@@ -35,7 +35,7 @@
 <body class="bg-paper">
 
 <!-- ========================= HEADER ========================= -->
-<header class="bg-ink text-paper sticky top-0 z-50">
+<header class="bg-ink text-paper border-b border-[#343432] sticky top-0 z-50">
   <div class="max-w-[1440px] mx-auto px-6 h-[77px] flex items-center justify-between">
     <a href="/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
       <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
@@ -45,14 +45,14 @@
       </span>
     </a>
 
-    <nav class="hidden md:flex items-center gap-8 font-mono text-xs font-medium tracking-wide uppercase">
+    <nav class="hidden md:flex items-center gap-8 font-mono text-sm font-medium tracking-[1.4px] uppercase">
       <a href="/#about" class="hover:text-signal transition-colors">About Us</a>
       <a href="/#services" class="hover:text-signal transition-colors">Services</a>
       <a href="/#how-we-work" class="hover:text-signal transition-colors">How We Work</a>
       <a href="/#contact" class="hover:text-signal transition-colors">Contact</a>
     </nav>
 
-    <a href="/#contact" class="hidden md:inline-block bg-signal text-ink font-mono text-xs font-semibold tracking-wide uppercase px-5 py-3 hover:bg-paper transition-colors">
+    <a href="/#contact" class="hidden md:inline-block border border-[#706B65] text-paper font-mono text-sm font-semibold tracking-[1.4px] uppercase px-6 py-3 hover:border-signal hover:text-signal transition-colors">
       Request a Consultation <span aria-hidden="true">↗</span>
     </a>
 
@@ -84,22 +84,25 @@
       <p class="font-mono text-sm font-medium tracking-wide text-signal uppercase mb-6 flex items-center gap-2">
         <span class="h-0.5 w-7 shrink-0 bg-signal"></span> MOKBU Cyber Intelligence
       </p>
-      <h1 id="hero-title" class="font-sans font-bold uppercase text-paper text-[44px] leading-[0.86] tracking-[-2px] sm:text-[64px] sm:tracking-[-3px] md:text-[93px] md:leading-[79.9px] md:tracking-[-5.11px]">
+      <h1 id="hero-title" class="font-sans font-bold uppercase text-paper text-[clamp(2.75rem,9.2vw,8.4375rem)] leading-[0.86] tracking-[-0.055em]">
         Follow<br>the signal<span class="text-signal">.</span>
       </h1>
-      <p class="mt-6 max-w-md text-lgray text-base md:text-lg">
+      <p class="mt-6 max-w-[49ch] text-paper text-[20px] leading-[1.625]">
         Open-source intelligence and cyber investigations for law firms, businesses, HR teams, security units and individuals. Every finding comes with its source.
       </p>
       <div class="mt-8 flex flex-wrap gap-4">
-        <a href="#services" class="bg-signal text-ink font-mono text-xs font-semibold uppercase tracking-wide px-6 py-4 hover:bg-paper transition-colors">Explore Services ↓</a>
-        <a href="#contact" class="border border-lgray text-paper font-mono text-xs font-semibold uppercase tracking-wide px-6 py-4 hover:border-signal hover:text-signal transition-colors">Request a Consultation</a>
+        <a href="#services" class="bg-signal text-ink font-mono text-sm font-semibold uppercase tracking-[1.4px] px-6 py-3.5 hover:bg-paper transition-colors">Explore Services ↓</a>
+        <a href="#contact" class="bg-ink/65 border border-lgray text-paper font-mono text-sm font-semibold uppercase tracking-[1.4px] px-6 py-3.5 hover:border-signal hover:text-signal transition-colors">Request a Consultation</a>
       </div>
-      <p class="mt-14 md:mt-20 inline-block bg-ink/80 font-mono text-[10px] font-semibold uppercase tracking-wide px-3 py-2 text-paper">■ OSINT / Digital Investigations</p>
     </div>
+
+    <p class="absolute bottom-6 right-6 md:bottom-10 md:right-10 lg:right-16 inline-flex items-center gap-2 bg-ink border border-[#716C64] font-mono text-sm font-medium uppercase tracking-[1.4px] px-3 py-1.5 text-paper">
+      <span class="size-2 shrink-0 bg-signal"></span> OSINT / Digital Investigations
+    </p>
   </section>
 
   <!-- ========================= TICKER ========================= -->
-  <div class="bg-ink border-t border-b border-charcoal overflow-hidden">
+  <div class="bg-[#131312] border-t border-b border-[#413e39] overflow-hidden">
     <div class="ticker-track py-4 font-mono text-xs md:text-sm font-semibold uppercase tracking-wide text-paper">
       <span class="flex items-center shrink-0">
         <span class="px-4">Fraud &amp; Crypto</span><span class="text-signal">+</span>
