@@ -1,0 +1,151 @@
+// =============================================================================
+// MOKBU — site interactivity: mobile nav, FAQ accordion, contact form.
+// Vanilla JS, no build step.
+// =============================================================================
+
+document.addEventListener('DOMContentLoaded', () => {
+  initMobileMenu();
+  initFaqAccordion();
+  initContactForm();
+});
+
+/* ---------------------------------------------------------------------------
+   Mobile navigation
+--------------------------------------------------------------------------- */
+function initMobileMenu() {
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  if (!toggle || !menu) return;
+
+  toggle.addEventListener('click', () => {
+    const isOpen = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!isOpen));
+    menu.classList.toggle('open', !isOpen);
+  });
+
+  // Close the menu after a nav link is tapped
+  menu.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      toggle.setAttribute('aria-expanded', 'false');
+      menu.classList.remove('open');
+    });
+  });
+}
+
+/* ---------------------------------------------------------------------------
+   FAQ accordion — independent rows, first open by default (set in markup),
+   toggled with Enter/Space (native <button> behavior) and aria-expanded kept
+   in sync for screen readers.
+--------------------------------------------------------------------------- */
+function initFaqAccordion() {
+  const items = document.querySelectorAll('.faq-item');
+  if (!items.length) return;
+
+  items.forEach((item) => {
+    const button = item.querySelector('.faq-question');
+    const symbol = item.querySelector('.faq-symbol');
+
+    button.addEventListener('click', () => {
+      const isOpen = item.getAttribute('data-open') === 'true';
+      const next = !isOpen;
+      item.setAttribute('data-open', String(next));
+      button.setAttribute('aria-expanded', String(next));
+      if (symbol) symbol.textContent = next ? '\u2212' : '+'; // − or +
+    });
+  });
+}
+
+/* ---------------------------------------------------------------------------
+   Contact form — client-side validation + Formspree submission.
+   Replace FORM_ENDPOINT below with the real Formspree URL
+   (e.g. https://formspree.io/f/xxxxxxxx) when it's ready.
+--------------------------------------------------------------------------- */
+function initContactForm() {
+  const form = document.getElementById('contact-form');
+  if (!form) return;
+
+  const FORM_ENDPOINT = 'https://formspree.io/f/REPLACE_WITH_FORM_ID';
+
+  const statusEl = document.getElementById('form-status');
+  const submitBtn = document.getElementById('form-submit');
+
+  const fields = [
+    { name: 'name', type: 'text', message: 'Please enter your name.' },
+    { name: 'email', type: 'email', message: 'Please enter a valid email address.' },
+    { name: 'role', type: 'select', message: 'Please choose an option.' },
+    { name: 'service', type: 'select', message: 'Please choose a service.' },
+    { name: 'situation', type: 'text', message: 'Please describe your situation.' },
+    { name: 'language', type: 'select', message: 'Please choose a language.' },
+  ];
+
+  function fieldWrap(name) {
+    return form.querySelector(`[data-field="${name}"]`);
+  }
+
+  function clearErrors() {
+    fields.forEach(({ name }) => {
+      const wrap = fieldWrap(name);
+      if (wrap) wrap.classList.remove('invalid');
+    });
+  }
+
+  function validate() {
+    let firstInvalid = null;
+    fields.forEach(({ name, type }) => {
+      const wrap = fieldWrap(name);
+      if (!wrap) return;
+      const el = wrap.querySelector('input, select, textarea');
+      let valid = true;
+
+      if (type === 'email') {
+        valid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value.trim());
+      } else {
+        valid = el.value.trim().length > 0;
+      }
+
+      wrap.classList.toggle('invalid', !valid);
+      if (!valid && !firstInvalid) firstInvalid = el;
+    });
+    return firstInvalid;
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    clearErrors();
+
+    const firstInvalid = validate();
+    if (firstInvalid) {
+      firstInvalid.focus();
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'SENDING…';
+
+    try {
+      const response = await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: new FormData(form),
+      });
+
+      if (response.ok) {
+        form.reset();
+        form.hidden = true;
+        statusEl.hidden = false;
+        statusEl.textContent =
+          'Thank you. We received your request. A MOKBU investigator will reply within 4 hours.';
+        statusEl.focus();
+      } else {
+        throw new Error('submission failed');
+      }
+    } catch (err) {
+      statusEl.hidden = false;
+      statusEl.textContent =
+        'Something went wrong sending your request. Please try again, or reach us on Session or LinkedIn.';
+    } finally {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'SEND REQUEST';
+    }
+  });
+}

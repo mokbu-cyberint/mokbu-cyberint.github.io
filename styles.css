@@ -1,0 +1,164 @@
+/* ==========================================================================
+   MOKBU — custom CSS (Tailwind CDN handles utility classes; this file holds
+   everything utilities can't: fonts loading, keyframes, accordion/menu
+   mechanics, focus states, and the handful of exact-match details from the
+   design spec that are awkward as inline utility soup).
+   ========================================================================== */
+
+:root {
+  --ink: #101010;
+  --paper: #F1EFE8;
+  --signal: #FF5852;
+  --deepred: #A62323;
+  --charcoal: #171716;
+  --beige: #E8E3D9;
+  --lgray: #D3CFC5;
+  --dgray: #3D3935;
+  --wgray: #BCB6AC;
+  --graphite: #28221F;
+  --sbtn-border: #706B65;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--paper);
+  color: var(--dgray);
+  font-family: 'Barlow', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--signal);
+  color: var(--ink);
+}
+
+/* Focus visibility across the whole site — never remove outlines, only restyle */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ---------- Wordmark ---------- */
+.wordmark {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+/* ---------- Scrolling ticker (continuous slow loop, right to left) ---------- */
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker-scroll 38s linear infinite;
+}
+
+.ticker-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
+}
+
+/* ---------- Mobile nav menu ---------- */
+#mobile-menu {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+#mobile-menu.open {
+  max-height: 28rem;
+}
+
+.menu-icon .bar {
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+#menu-toggle[aria-expanded="true"] .bar-top {
+  transform: translateY(6px) rotate(45deg);
+}
+#menu-toggle[aria-expanded="true"] .bar-mid {
+  opacity: 0;
+}
+#menu-toggle[aria-expanded="true"] .bar-bottom {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+/* ---------- FAQ accordion ---------- */
+.faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.3s ease;
+}
+.faq-item[data-open="true"] .faq-panel {
+  grid-template-rows: 1fr;
+}
+.faq-panel > div {
+  overflow: hidden;
+}
+.faq-symbol {
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 400;
+}
+
+/* ---------- Legal pages (Privacy / Terms) ---------- */
+.legal-body p,
+.legal-body li {
+  text-align: justify;
+  hyphens: auto;
+}
+.legal-body h2 {
+  font-family: 'Barlow', sans-serif;
+  font-weight: 700;
+}
+.legal-body section + section {
+  border-top: 1px solid var(--wgray);
+}
+.legal-body table th,
+.legal-body table td {
+  border: 1px solid var(--wgray);
+}
+
+/* ---------- Form ---------- */
+.form-field-error {
+  display: none;
+}
+.form-field.invalid .form-field-error {
+  display: block;
+}
+.form-field.invalid input,
+.form-field.invalid select,
+.form-field.invalid textarea {
+  border-color: var(--signal) !important;
+}
+
+/* Honeypot — hidden from sighted users and keyboard tab order, still visible to simple bots */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+/* ---------- 404 gradient panel ---------- */
+.gradient-404 {
+  background: linear-gradient(180deg, var(--charcoal) 0%, var(--graphite) 100%);
+}
