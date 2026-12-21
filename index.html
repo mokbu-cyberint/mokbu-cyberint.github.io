@@ -36,12 +36,12 @@
 
 <!-- ========================= HEADER ========================= -->
 <header class="bg-ink text-paper sticky top-0 z-50">
-  <div class="max-w-7xl mx-auto px-6 md:px-10 h-20 flex items-center justify-between">
-    <a href="/" class="flex items-center gap-3 shrink-0">
-      <img src="/images/logo-96.png" alt="MOKBU" width="40" height="40" class="w-10 h-10">
-      <span class="leading-tight">
-        <span class="wordmark block text-2xl tracking-wide">MOKBU</span>
-        <span class="block text-[10px] font-semibold tracking-[0.2em] text-lgray -mt-1">CYBER INTELLIGENCE</span>
+  <div class="max-w-[1440px] mx-auto px-6 h-[77px] flex items-center justify-between">
+    <a href="/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
+      <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
+      <span class="flex flex-col">
+        <span class="wordmark font-condensed font-bold text-[28px] leading-[23.8px] text-paper">MOKBU</span>
+        <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
       </span>
     </a>
 
@@ -76,26 +76,25 @@
 
 <main>
   <!-- ========================= HERO ========================= -->
-  <section class="bg-ink text-paper overflow-hidden">
-    <div class="max-w-7xl mx-auto px-6 md:px-10 pt-14 pb-14 md:pt-20 md:pb-20 grid md:grid-cols-2 gap-10 items-center">
-      <div>
-        <p class="font-mono text-xs font-semibold tracking-[0.2em] text-signal uppercase mb-6">■ MOKBU Cyber Intelligence</p>
-        <h1 class="font-sans font-bold leading-[0.95] text-[16vw] sm:text-6xl md:text-6xl lg:text-7xl uppercase">
-          Follow<br>the signal<span class="text-signal">.</span>
-        </h1>
-        <p class="mt-6 max-w-md text-lgray text-base md:text-lg">
-          Open-source intelligence and cyber investigations for law firms, businesses, HR teams, security units and individuals. Every finding comes with its source.
-        </p>
-        <div class="mt-8 flex flex-wrap gap-4">
-          <a href="#services" class="bg-signal text-ink font-mono text-xs font-semibold uppercase tracking-wide px-6 py-4 hover:bg-paper transition-colors">Explore Services ↓</a>
-          <a href="#contact" class="border border-lgray text-paper font-mono text-xs font-semibold uppercase tracking-wide px-6 py-4 hover:border-signal hover:text-signal transition-colors">Request a Consultation</a>
-        </div>
-      </div>
+  <section class="relative isolate bg-[#171717] text-paper overflow-hidden">
+    <img src="/images/hero.jpg" alt="A lone figure in a long coat walking down a rain-soaked city street at night, lit by a single street lamp" class="absolute inset-0 -z-20 size-full object-cover grayscale">
+    <div class="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(16,16,16,0.97)_0%,rgba(16,16,16,0.88)_35%,rgba(16,16,16,0.45)_70%,rgba(16,16,16,0.2)_100%)]"></div>
 
-      <div class="relative">
-        <img src="/images/hero.jpg" alt="A lone figure in a long coat walking down a rain-soaked city street at night, lit by a single street lamp" class="w-full h-[280px] md:h-[480px] object-cover grayscale">
-        <span class="absolute bottom-4 right-4 bg-ink/80 font-mono text-[10px] font-semibold uppercase tracking-wide px-3 py-2 text-paper">■ OSINT / Digital Investigations</span>
+    <div class="mx-auto w-full max-w-[1440px] px-6 py-20 md:py-28 lg:py-36">
+      <p class="font-mono text-sm font-medium tracking-wide text-signal uppercase mb-6 flex items-center gap-2">
+        <span class="h-0.5 w-7 shrink-0 bg-signal"></span> MOKBU Cyber Intelligence
+      </p>
+      <h1 id="hero-title" class="font-sans font-bold uppercase text-paper text-[44px] leading-[0.86] tracking-[-2px] sm:text-[64px] sm:tracking-[-3px] md:text-[93px] md:leading-[79.9px] md:tracking-[-5.11px]">
+        Follow<br>the signal<span class="text-signal">.</span>
+      </h1>
+      <p class="mt-6 max-w-md text-lgray text-base md:text-lg">
+        Open-source intelligence and cyber investigations for law firms, businesses, HR teams, security units and individuals. Every finding comes with its source.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="#services" class="bg-signal text-ink font-mono text-xs font-semibold uppercase tracking-wide px-6 py-4 hover:bg-paper transition-colors">Explore Services ↓</a>
+        <a href="#contact" class="border border-lgray text-paper font-mono text-xs font-semibold uppercase tracking-wide px-6 py-4 hover:border-signal hover:text-signal transition-colors">Request a Consultation</a>
       </div>
+      <p class="mt-14 md:mt-20 inline-block bg-ink/80 font-mono text-[10px] font-semibold uppercase tracking-wide px-3 py-2 text-paper">■ OSINT / Digital Investigations</p>
     </div>
   </section>
 
@@ -123,7 +122,7 @@
 
   <!-- ========================= ABOUT ========================= -->
   <section id="about" class="bg-paper text-dgray py-20 md:py-28">
-    <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="max-w-[1440px] mx-auto px-6">
       <p class="font-mono text-xs font-semibold text-deepred uppercase tracking-wide mb-4">01 / About Us</p>
       <div class="grid md:grid-cols-2 gap-10 md:gap-16">
         <h2 class="font-sans font-bold text-4xl md:text-5xl lg:text-6xl uppercase leading-[1.05] text-ink">
@@ -180,7 +179,7 @@
 
   <!-- ========================= SERVICES ========================= -->
   <section id="services" class="bg-ink text-paper py-20 md:py-28">
-    <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="max-w-[1440px] mx-auto px-6">
       <p class="font-mono text-xs font-semibold text-signal uppercase tracking-wide mb-4">02 / Services</p>
       <h2 class="font-sans font-bold text-4xl md:text-5xl lg:text-6xl uppercase leading-[1.05] mb-3">What we do<span class="text-signal">.</span></h2>
       <p class="text-lgray mb-12 max-w-2xl">Six service lines, one method: sources shown, limits stated.</p>
@@ -263,7 +262,7 @@
 
   <!-- ========================= HOW WE WORK + FAQ ========================= -->
   <section id="how-we-work" class="bg-paper text-dgray py-20 md:py-28">
-    <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="max-w-[1440px] mx-auto px-6">
       <p class="font-mono text-xs font-semibold text-deepred uppercase tracking-wide mb-4">03 / How We Work</p>
       <h2 class="font-sans font-bold text-4xl md:text-5xl lg:text-6xl uppercase leading-[1.05] text-ink mb-12">
         From first message<br>to written report<span class="text-signal">.</span>
@@ -367,7 +366,7 @@
 
   <!-- ========================= CONTACT ========================= -->
   <section id="contact" class="bg-ink text-paper py-20 md:py-28">
-    <div class="max-w-7xl mx-auto px-6 md:px-10">
+    <div class="max-w-[1440px] mx-auto px-6">
       <p class="font-mono text-xs font-semibold text-signal uppercase tracking-wide mb-4">04 / Contact</p>
       <h2 class="font-sans font-bold text-4xl md:text-5xl lg:text-6xl uppercase leading-[1.05] mb-4">Get in touch<span class="text-signal">.</span></h2>
       <p class="text-lgray max-w-2xl mb-12">Contact MOKBU in English or Spanish. Start with a brief overview and leave sensitive case details out of your first message. We reply within 4 hours.</p>
@@ -475,7 +474,7 @@
 
 <!-- ========================= FOOTER ========================= -->
 <footer class="bg-ink text-lgray">
-  <div class="max-w-7xl mx-auto px-6 md:px-10 py-14 grid gap-10 md:grid-cols-[auto_1fr] md:items-start">
+  <div class="max-w-[1440px] mx-auto px-6 py-14 grid gap-10 md:grid-cols-[auto_1fr] md:items-start">
     <a href="/" class="flex items-center gap-3">
       <img src="/images/logo-64.png" alt="MOKBU" width="32" height="32" class="w-8 h-8">
       <span class="leading-tight">
@@ -492,7 +491,7 @@
     </div>
   </div>
 
-  <div class="max-w-7xl mx-auto px-6 md:px-10 pb-10 flex flex-col md:flex-row md:items-center md:justify-between gap-3 text-xs border-t border-charcoal pt-6">
+  <div class="max-w-[1440px] mx-auto px-6 pb-10 flex flex-col md:flex-row md:items-center md:justify-between gap-3 text-xs border-t border-charcoal pt-6">
     <p class="font-mono">© 2026 MOKBU Cyber Intelligence.</p>
     <p class="max-w-2xl md:text-right">MOKBU provides intelligence and investigative services based on open sources and technical analysis. Reports are not legal advice.</p>
   </div>
