@@ -36,7 +36,7 @@
 
 <!-- ========================= HEADER ========================= -->
 <header class="bg-ink text-paper border-b border-[#343432] sticky top-0 z-50">
-  <div class="max-w-[1440px] mx-auto px-6 h-[77px] flex items-center justify-between">
+  <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 h-[77px] flex items-center justify-between">
     <a href="/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
       <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
       <span class="flex flex-col">
@@ -92,27 +92,28 @@
 </main>
 
 <!-- ========================= FOOTER ========================= -->
-<footer class="bg-ink text-lgray">
-  <div class="max-w-[1440px] mx-auto px-6 py-14 flex flex-wrap items-center justify-between gap-8">
-    <a href="/" class="inline-flex items-center gap-3 shrink-0">
-      <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
-      <span class="flex flex-col">
-        <span class="wordmark font-condensed font-bold text-[28px] leading-[23.8px] text-paper">MOKBU</span>
-        <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
-      </span>
-    </a>
-
-    <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-10 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
-      <a href="/privacy/" class="hover:text-signal">Privacy</a>
-      <a href="/terms/" class="hover:text-signal">Terms</a>
-      <a href="/guides/" class="hover:text-signal">Free Guides</a>
-      <span>EN / ES</span>
+<footer class="border-t border-[#413e39] bg-ink text-paper">
+  <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 py-7">
+    <div class="flex flex-wrap items-center justify-between gap-8">
+      <a href="/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
+        <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
+        <span class="flex flex-col">
+          <span class="wordmark font-condensed font-bold text-[28px] leading-[23.8px] text-paper">MOKBU</span>
+          <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
+        </span>
+      </a>
+      <p class="text-sm text-lgray">© 2026 MOKBU Cyber Intelligence</p>
     </div>
-  </div>
 
-  <div class="max-w-[1440px] mx-auto px-6 pb-10 flex flex-col md:flex-row md:items-center md:justify-between gap-3 text-sm border-t border-[#413e39] pt-6">
-    <p class="font-mono">© 2026 MOKBU Cyber Intelligence.</p>
-    <p class="max-w-2xl md:text-right">MOKBU provides intelligence and investigative services based on open sources and technical analysis. Reports are not legal advice.</p>
+    <div class="mt-5 flex flex-col justify-between gap-10 border-t border-[#413e39] pt-3 md:flex-row">
+      <nav aria-label="Footer" class="flex flex-wrap items-center gap-x-5 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
+        <a href="/privacy/" class="inline-flex min-h-11 items-center hover:text-signal">Privacy</a>
+        <a href="/terms/" class="inline-flex min-h-11 items-center hover:text-signal">Terms</a>
+        <a href="/guides/" class="inline-flex min-h-11 items-center hover:text-signal">Free Guides</a>
+        <span class="inline-flex min-h-11 items-center">EN / ES</span>
+      </nav>
+      <p class="max-w-[30.5rem] text-sm leading-[18px] text-lgray">MOKBU provides intelligence and investigative services based on open sources and technical analysis. Reports are not legal advice.</p>
+    </div>
   </div>
 </footer>
 
