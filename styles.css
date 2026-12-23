@@ -61,7 +61,8 @@ textarea:focus-visible,
   animation: ticker-scroll 38s linear infinite;
 }
 
-.ticker-track:hover {
+.ticker-track:hover,
+.ticker-track.paused {
   animation-play-state: paused;
 }
 
@@ -162,3 +163,18 @@ textarea:focus-visible,
 .gradient-404 {
   background: linear-gradient(180deg, var(--charcoal) 0%, var(--graphite) 100%);
 }
+
+/* ---------- Justified, hyphenated body copy (matches design: hyphens-auto + text-justify) ---------- */
+.just {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  text-wrap: pretty;
+}
+
+/* ---------- Ticker pause control ---------- */
+#ticker-toggle[aria-pressed="true"] .ticker-icon-pause { display: none; }
+#ticker-toggle[aria-pressed="true"] .ticker-icon-play { display: block; }
+
+/* Native select chevron stays visible on the dark form */
+select { color-scheme: dark; }
