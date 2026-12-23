@@ -6,6 +6,7 @@
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initFaqAccordion();
+  initTickerToggle();
   initContactForm();
 });
 
@@ -147,5 +148,20 @@ function initContactForm() {
       submitBtn.disabled = false;
       submitBtn.textContent = 'SEND REQUEST';
     }
+  });
+}
+
+/* ---------------------------------------------------------------------------
+   Ticker pause / play control
+--------------------------------------------------------------------------- */
+function initTickerToggle() {
+  const btn = document.getElementById('ticker-toggle');
+  const track = document.querySelector('.ticker-track');
+  if (!btn || !track) return;
+  btn.addEventListener('click', () => {
+    const paused = btn.getAttribute('aria-pressed') === 'true';
+    btn.setAttribute('aria-pressed', String(!paused));
+    btn.setAttribute('aria-label', paused ? 'Pause scrolling ticker' : 'Play scrolling ticker');
+    track.classList.toggle('paused', !paused);
   });
 }
