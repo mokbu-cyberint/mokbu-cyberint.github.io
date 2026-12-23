@@ -36,7 +36,7 @@
 
 <!-- ========================= HEADER ========================= -->
 <header class="bg-ink text-paper border-b border-[#343432] sticky top-0 z-50">
-  <div class="max-w-[1440px] mx-auto px-6 h-[77px] flex items-center justify-between">
+  <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 h-[77px] flex items-center justify-between">
     <a href="/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
       <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
       <span class="flex flex-col">
@@ -76,359 +76,316 @@
 
 <main>
   <!-- ========================= HERO ========================= -->
-  <section class="relative isolate bg-[#171717] text-paper overflow-hidden">
+  <section class="relative isolate overflow-hidden bg-[#171717] text-paper">
     <img src="/images/hero.jpg" alt="A lone figure in a long coat walking down a rain-soaked city street at night, lit by a single street lamp" class="absolute inset-0 -z-20 size-full object-cover grayscale">
     <div class="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(16,16,16,0.97)_0%,rgba(16,16,16,0.88)_35%,rgba(16,16,16,0.45)_70%,rgba(16,16,16,0.2)_100%)]"></div>
 
-    <div class="mx-auto w-full max-w-[1440px] px-6 py-20 md:py-28 lg:py-36">
-      <p class="font-mono text-sm font-medium tracking-wide text-signal uppercase mb-6 flex items-center gap-2">
+    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 py-16 pb-28 md:py-[86px]">
+      <p class="mb-6 flex items-center gap-3 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
         <span class="h-0.5 w-7 shrink-0 bg-signal"></span> MOKBU Cyber Intelligence
       </p>
-      <h1 id="hero-title" class="font-sans font-bold uppercase text-paper text-[clamp(2.75rem,9.2vw,8.4375rem)] leading-[0.86] tracking-[-0.055em]">
+      <h1 id="hero-title" class="font-sans font-bold uppercase text-paper text-[clamp(2.75rem,9.3vw,8.4375rem)] leading-[0.86] tracking-[-0.055em]">
         Follow<br>the signal<span class="text-signal">.</span>
       </h1>
-      <p class="mt-6 max-w-[49ch] text-paper text-[20px] leading-[1.625]">
+      <p class="mt-7 max-w-[49ch] text-[20px] leading-[1.625] text-paper">
         Open-source intelligence and cyber investigations for law firms, businesses, HR teams, security units and individuals. Every finding comes with its source.
       </p>
-      <div class="mt-8 flex flex-wrap gap-4">
-        <a href="#services" class="bg-signal text-ink font-mono text-sm font-semibold uppercase tracking-[1.4px] px-6 py-3.5 hover:bg-paper transition-colors">Explore Services ↓</a>
-        <a href="#contact" class="bg-ink/65 border border-lgray text-paper font-mono text-sm font-semibold uppercase tracking-[1.4px] px-6 py-3.5 hover:border-signal hover:text-signal transition-colors">Request a Consultation</a>
+      <div class="mt-6 flex flex-wrap gap-4">
+        <a href="#services" class="bg-signal px-6 py-3.5 font-mono text-sm font-semibold uppercase tracking-[1.4px] text-ink transition-colors hover:bg-paper">Explore Services ↓</a>
+        <a href="#contact" class="border border-lgray bg-ink/65 px-5 py-3.5 font-mono text-sm font-semibold uppercase tracking-[1.4px] text-paper transition-colors hover:border-signal hover:text-signal">Request a Consultation</a>
       </div>
     </div>
 
-    <p class="absolute bottom-6 right-6 md:bottom-10 md:right-10 lg:right-16 inline-flex items-center gap-2 bg-ink border border-[#716C64] font-mono text-sm font-medium uppercase tracking-[1.4px] px-3 py-1.5 text-paper">
+    <p class="absolute bottom-8 right-6 inline-flex items-center gap-2 border border-[#716C64] bg-ink px-3 py-1.5 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper sm:right-8 lg:right-16">
       <span class="size-2 shrink-0 bg-signal"></span> OSINT / Digital Investigations
     </p>
   </section>
 
   <!-- ========================= TICKER ========================= -->
-  <div class="bg-[#131312] border-t border-b border-[#413e39] overflow-hidden">
-    <div class="ticker-track py-4 font-mono text-xs md:text-sm font-semibold uppercase tracking-wide text-paper">
-      <span class="flex items-center shrink-0">
-        <span class="px-4">Fraud &amp; Crypto</span><span class="text-signal">+</span>
-        <span class="px-4">Due Diligence</span><span class="text-signal">+</span>
-        <span class="px-4">Threat Intelligence</span><span class="text-signal">+</span>
-        <span class="px-4">Brand Protection</span><span class="text-signal">+</span>
-        <span class="px-4">Investigations &amp; Attribution</span><span class="text-signal">+</span>
-        <span class="px-4">Security Assessments</span><span class="text-lgray px-2">‖</span>
-      </span>
-      <span class="flex items-center shrink-0" aria-hidden="true">
-        <span class="px-4">Fraud &amp; Crypto</span><span class="text-signal">+</span>
-        <span class="px-4">Due Diligence</span><span class="text-signal">+</span>
-        <span class="px-4">Threat Intelligence</span><span class="text-signal">+</span>
-        <span class="px-4">Brand Protection</span><span class="text-signal">+</span>
-        <span class="px-4">Investigations &amp; Attribution</span><span class="text-signal">+</span>
-        <span class="px-4">Security Assessments</span><span class="text-lgray px-2">‖</span>
-      </span>
+  <div class="border-t border-[#413e39] bg-[#131312]">
+    <div class="relative">
+      <div class="overflow-hidden">
+        <div class="ticker-track h-[47px] items-center font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
+          <span class="flex shrink-0 items-center"><span class="px-6">Fraud &amp; Crypto</span><span class="text-signal">+</span><span class="px-6">Due Diligence</span><span class="text-signal">+</span><span class="px-6">Threat Intelligence</span><span class="text-signal">+</span><span class="px-6">Brand Protection</span><span class="text-signal">+</span><span class="px-6">Investigations &amp; Attribution</span><span class="text-signal">+</span><span class="px-6">Security Assessments</span><span class="text-signal">+</span></span>
+          <span class="flex shrink-0 items-center" aria-hidden="true"><span class="px-6">Fraud &amp; Crypto</span><span class="text-signal">+</span><span class="px-6">Due Diligence</span><span class="text-signal">+</span><span class="px-6">Threat Intelligence</span><span class="text-signal">+</span><span class="px-6">Brand Protection</span><span class="text-signal">+</span><span class="px-6">Investigations &amp; Attribution</span><span class="text-signal">+</span><span class="px-6">Security Assessments</span><span class="text-signal">+</span></span>
+        </div>
+      </div>
+      <button id="ticker-toggle" type="button" aria-pressed="false" aria-label="Pause scrolling ticker" class="absolute right-0 top-0 flex h-[47px] w-14 items-center justify-center border-l border-[#413e39] bg-[#131312] text-signal">
+        <svg class="ticker-icon-pause size-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3.5" y="2.5" width="3" height="11"/><rect x="9.5" y="2.5" width="3" height="11"/></svg>
+        <svg class="ticker-icon-play hidden size-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+      </button>
     </div>
+    <div class="h-12 border-t border-[#413e39] bg-ink"></div>
   </div>
 
   <!-- ========================= ABOUT ========================= -->
-  <section id="about" class="bg-paper text-dgray py-20 md:py-28">
-    <div class="max-w-[1440px] mx-auto px-6">
-      <p class="font-mono text-sm font-semibold text-deepred uppercase tracking-[1.4px] mb-4">01 / About Us</p>
-      <div class="grid md:grid-cols-2 gap-10 md:gap-16">
-        <h2 class="font-sans font-bold text-[clamp(2.25rem,6vw,5.1875rem)] uppercase leading-[0.9375] tracking-[-0.055em] text-ink">
-          Evidence over<br>assumptions<span class="text-signal">.</span>
-        </h2>
-        <div class="border-l-2 border-deepred pl-6">
-          <p class="font-semibold text-lg md:text-xl text-ink leading-snug">
-            Is this investment real? Can we trust this partner? What could an attacker already know about us?
-          </p>
+  <section id="about" class="bg-paper py-16 text-dgray md:py-24" aria-labelledby="about-title">
+    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
+      <div class="grid gap-8 lg:grid-cols-[1.1fr_1fr] lg:gap-14">
+        <div>
+          <p class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">01 / About Us</p>
+          <h2 id="about-title" class="font-sans font-bold uppercase text-[clamp(2.25rem,6.1vw,5.2rem)] leading-[0.9375] tracking-[-0.055em] mt-5 text-ink">Evidence over<br>assumptions<span class="text-signal">.</span></h2>
+        </div>
+        <div class="max-w-[66ch] space-y-5 text-dgray lg:row-span-2 lg:pt-10">
+          <p class="just border-l-2 border-deepred pl-4 text-2xl font-semibold leading-snug text-ink">Is this investment real? Can we trust this partner? What could an attacker already know about us?</p>
+          <p class="just text-lg leading-relaxed">MOKBU is a cyber intelligence firm working across the Americas and Europe. We help law firms, companies, HR teams, security units and individuals find out what can be verified. We combine open-source intelligence, technical analysis and fraud investigation. Every report shows its sources, separates what the evidence supports from what still needs checking, and states its limits.</p>
+        </div>
+        <div class="lg:self-start">
+          <ul class="grid max-w-[40rem] grid-cols-1 gap-x-6 gap-y-3 border-l-2 border-deepred bg-beige px-5 py-4 sm:grid-cols-2">
+            <li class="flex items-start gap-2 text-base font-semibold leading-snug text-ink"><span class="mt-[0.5em] size-1.5 shrink-0 bg-deepred"></span><span class="text-pretty">NDA available on request</span></li>
+            <li class="flex items-start gap-2 text-base font-semibold leading-snug text-ink"><span class="mt-[0.5em] size-1.5 shrink-0 bg-deepred"></span><span class="text-pretty">English and Spanish</span></li>
+            <li class="flex items-start gap-2 text-base font-semibold leading-snug text-ink"><span class="mt-[0.5em] size-1.5 shrink-0 bg-deepred"></span><span class="text-pretty">Work across the Americas and Europe</span></li>
+            <li class="flex items-start gap-2 text-base font-semibold leading-snug text-ink"><span class="mt-[0.5em] size-1.5 shrink-0 bg-deepred"></span><span class="text-pretty">Sources and limits stated in every report</span></li>
+          </ul>
         </div>
       </div>
 
-      <div class="mt-10 grid md:grid-cols-2 gap-10 items-start">
-        <div class="bg-beige p-5 md:p-4 grid sm:grid-cols-2 gap-x-5 gap-y-3 font-semibold text-ink text-base">
-          <p><span class="text-deepred">■</span> NDA available on request</p>
-          <p><span class="text-deepred">■</span> English and Spanish</p>
-          <p><span class="text-deepred">■</span> Work across the Americas and Europe</p>
-          <p><span class="text-deepred">■</span> Sources and limits stated in every report</p>
-        </div>
-        <p class="text-lg leading-relaxed">
-          MOKBU is a cyber intelligence firm working across the Americas and Europe. We help law firms, companies, HR teams and individuals find out what can be verified, and what still needs checking. We combine open-source intelligence, technical analysis and fraud investigation. Every report shows its sources, separates what the evidence supports from what still needs checking, and states its limits.
-        </p>
-      </div>
+      <ul class="mt-10 grid divide-y divide-wgray border-y border-wgray md:grid-cols-3 md:divide-x md:divide-y-0">
+        <li class="py-5 md:px-5 md:first:pl-0">
+          <span class="block font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">Sources shown:</span>
+          <p class="just mt-1 text-base text-dgray">each finding links to where it came from.</p>
+        </li>
+        <li class="py-5 md:px-5">
+          <span class="block font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">Limits stated:</span>
+          <p class="just mt-1 text-base text-dgray">we say what we could not confirm.</p>
+        </li>
+        <li class="py-5 md:px-5 md:last:pr-0">
+          <span class="block font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">Clear boundaries:</span>
+          <p class="just mt-1 text-base text-dgray">we decline requests that target or harm private individuals.</p>
+        </li>
+      </ul>
 
-      <div class="mt-14 grid sm:grid-cols-3 gap-8 border-t border-wgray pt-10">
-        <div>
-          <p class="font-mono text-sm font-semibold text-deepred uppercase tracking-[1.4px] mb-2">Sources shown:</p>
-          <p class="text-base">each finding links to where it came from.</p>
-        </div>
-        <div>
-          <p class="font-mono text-sm font-semibold text-deepred uppercase tracking-[1.4px] mb-2">Limits stated:</p>
-          <p class="text-base">we say what we could not confirm.</p>
-        </div>
-        <div>
-          <p class="font-mono text-sm font-semibold text-deepred uppercase tracking-[1.4px] mb-2">Clear boundaries:</p>
-          <p class="text-base">we decline requests that target or harm private individuals.</p>
-        </div>
-      </div>
+      <p class="just mt-6 max-w-4xl text-lg leading-relaxed text-dgray">Our team takes part in Trace Labs OSINT search parties, which help find missing persons. We also give part of our capacity to pro bono support for NGOs and non-profits.</p>
 
-      <p class="mt-10 max-w-3xl text-base">
-        Our team takes part in Trace Labs OSINT search parties, which help find missing persons. We also give part of our capacity to pro bono support for NGOs and non-profits.
-      </p>
-
-      <div class="mt-10 bg-beige p-6 md:p-8 border-l-4 border-deepred">
-        <p class="font-bold text-xl text-ink mb-4">What we will not do</p>
-        <ul class="list-disc pl-5 space-y-2 text-base marker:text-deepred">
+      <div class="mt-10 grid gap-4 border-l-2 border-deepred bg-beige p-7 lg:grid-cols-[1fr_3fr]">
+        <h3 class="text-xl font-bold text-ink">What we will not do</h3>
+        <ul class="just max-w-[42.5rem] list-disc space-y-2 pl-5 text-base leading-relaxed text-dgray">
           <li>We do not promise to find anyone or anything. We tell you what the evidence supports.</li>
           <li>We do not take cases meant to harass, stalk or expose private individuals.</li>
-          <li>In many cases funds can be traced and recovered, at least in part, and the sooner you contact us, the more evidence can still be preserved. We tell you at the start what kind of case yours looks like. We do not promise recovery, because no honest firm can.</li>
+          <li>In many cases funds can be traced and recovered, at least in part, and the sooner you contact us, the more evidence can still be preserved. We tell you at the start which kind of case yours looks like. We do not promise recovery, because no honest firm can.</li>
         </ul>
       </div>
     </div>
   </section>
 
   <!-- ========================= SERVICES ========================= -->
-  <section id="services" class="bg-ink text-paper py-20 md:py-28">
-    <div class="max-w-[1440px] mx-auto px-6">
-      <p class="font-mono text-sm font-semibold text-signal uppercase tracking-[1.4px] mb-4">02 / Services</p>
-      <h2 class="font-sans font-bold text-[clamp(2.25rem,6vw,5.1875rem)] uppercase leading-[0.9375] tracking-[-0.055em] mb-3">What we do<span class="text-signal">.</span></h2>
-      <p class="text-lgray text-lg mb-12 max-w-2xl">Six service lines, one method: sources shown, limits stated.</p>
+  <section id="services" class="bg-ink py-16 text-paper md:py-24" aria-labelledby="services-title">
+    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
+      <p class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-signal">02 / Services</p>
+      <h2 id="services-title" class="font-sans font-bold uppercase text-[clamp(2.25rem,6.1vw,5.2rem)] leading-[0.9375] tracking-[-0.055em] mt-5">What we do<span class="text-signal">.</span></h2>
+      <p class="just mt-5 text-lg text-lgray">Six service lines, one method: sources shown, limits stated.</p>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <article class="bg-charcoal p-6 md:p-7">
-          <p class="font-mono text-sm font-semibold text-signal tracking-[1.4px] mb-3">01</p>
-          <h3 class="font-sans font-bold uppercase text-2xl mb-3">Fraud &amp; Crypto Investigations</h3>
-          <p class="text-base text-lgray mb-4">Investigate suspected scams, investment fraud and crypto movements. We trace related accounts, websites and public blockchain activity, and document what the evidence shows.</p>
-          <p class="text-base mb-1"><span class="font-semibold text-paper">Includes:</span> <span class="text-lgray">fraud rings and corporate investment schemes; travel insurance fraud; AML/KYC checks; tracking illicit crypto transactions; criminal referrals for law enforcement.</span></p>
-          <p class="text-base"><span class="font-semibold text-paper">For:</span> <span class="text-lgray">individuals checking before they pay, businesses, law firms, security units.</span></p>
-        </article>
+      <ol class="mt-10 grid gap-px border border-[#453F39] bg-[#453F39] sm:grid-cols-2 lg:grid-cols-3">
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">01</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Fraud &amp; Crypto Investigations</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Investigate suspected scams, investment fraud and crypto movements. We trace related accounts, websites and public blockchain activity, and document what the evidence shows.</p>
+            <p class="just"><strong class="font-bold text-paper">Includes:</strong> fraud rings and corporate investment schemes; travel insurance fraud; AML and KYC checks; tracking illicit crypto transactions; criminal referrals for law enforcement.</p>
+            <p class="just"><strong class="font-bold text-paper">For:</strong> individuals checking before they pay, businesses, law firms, security units.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">02</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Due Diligence &amp; Screening</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Verify people and companies before you commit: candidates, executives, business partners and investment opportunities.</p>
+            <p class="just"><strong class="font-bold text-paper">Includes:</strong> employment, education, credential and license checks; executive due diligence; insider-threat and business data exposure checks.</p>
+            <p class="just"><strong class="font-bold text-paper">Turnaround:</strong> HR checks in 24 to 48 hours.</p>
+            <p class="just"><strong class="font-bold text-paper">For:</strong> HR teams, law firms, businesses, individuals.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">03</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Cyber Threat Intelligence</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Monitor public sources and the dark web for threats to your organization, and see what is already exposed about you online.</p>
+            <p class="just"><strong class="font-bold text-paper">Includes:</strong> threat reports for your industry; dark web research and monitoring; data exposure checks; breach monitoring and data takedown.</p>
+            <p class="just"><strong class="font-bold text-paper">For:</strong> businesses, security units, individuals.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">04</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Investigations &amp; Attribution</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Link online identities and infrastructure to real-world actors, and trace hidden assets, when the evidence supports it.</p>
+            <p class="just"><strong class="font-bold text-paper">Includes:</strong> threat actor attribution; mapping of malicious IPs, domains and hosting; asset tracing and support for recovery efforts. Recovery is possible in many cases, but never guaranteed.</p>
+            <p class="just"><strong class="font-bold text-paper">For:</strong> law firms, security units, law enforcement.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">05</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Brand &amp; IP Protection</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Find counterfeits, impersonation and infringement of your trademarks, domains, copyright and patents.</p>
+            <p class="just"><strong class="font-bold text-paper">Includes:</strong> analysis of illicit websites and apps to identify who runs them; test purchases and site visits; market surveys.</p>
+            <p class="just"><strong class="font-bold text-paper">For:</strong> businesses, law firms.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">06</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Security Assessments</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Vulnerability assessments, penetration tests and red teaming for businesses and agencies, authorized in writing before any work starts.</p>
+            <p class="just"><strong class="font-bold text-paper">Includes:</strong> protection against ransomware, business email compromise and phishing; security for remote teams; separate packages for companies and law enforcement agencies.</p>
+            <p class="just"><strong class="font-bold text-paper">For:</strong> small and medium businesses, security units, agencies.</p>
+          </div>
+        </li>
+      </ol>
 
-        <article class="bg-charcoal p-6 md:p-7">
-          <p class="font-mono text-sm font-semibold text-signal tracking-[1.4px] mb-3">02</p>
-          <h3 class="font-sans font-bold uppercase text-2xl mb-3">Due Diligence &amp; Screening</h3>
-          <p class="text-base text-lgray mb-4">Verify people and companies before you commit: candidates, executives, business partners and investment opportunities.</p>
-          <p class="text-base mb-1"><span class="font-semibold text-paper">Includes:</span> <span class="text-lgray">employment, education, credential and license checks; executive due diligence; insider-threat and business data exposure checks.</span></p>
-          <p class="text-base mb-1"><span class="font-semibold text-paper">Turnaround:</span> <span class="text-lgray">HR checks in 24 to 48 hours.</span></p>
-          <p class="text-base"><span class="font-semibold text-paper">For:</span> <span class="text-lgray">HR teams, law firms, businesses, individuals.</span></p>
-        </article>
-
-        <article class="bg-charcoal p-6 md:p-7">
-          <p class="font-mono text-sm font-semibold text-signal tracking-[1.4px] mb-3">03</p>
-          <h3 class="font-sans font-bold uppercase text-2xl mb-3">Cyber Threat Intelligence</h3>
-          <p class="text-base text-lgray mb-4">Monitor public sources and the dark web for threats to your organization, and see what is already exposed about you online.</p>
-          <p class="text-base mb-1"><span class="font-semibold text-paper">Includes:</span> <span class="text-lgray">threat reports for your industry; dark web research and monitoring; data exposure checks; breach monitoring and takedown.</span></p>
-          <p class="text-base"><span class="font-semibold text-paper">For:</span> <span class="text-lgray">businesses, security units, individuals.</span></p>
-        </article>
-
-        <article class="bg-charcoal p-6 md:p-7">
-          <p class="font-mono text-sm font-semibold text-signal tracking-[1.4px] mb-3">04</p>
-          <h3 class="font-sans font-bold uppercase text-2xl mb-3">Investigations &amp; Attribution</h3>
-          <p class="text-base text-lgray mb-4">Link online identities and infrastructure to real-world actors, when the evidence supports it.</p>
-          <p class="text-base mb-1"><span class="font-semibold text-paper">Includes:</span> <span class="text-lgray">threat actor attribution; mapping of malicious IPs, domains and hosting; asset tracing and support for recovery efforts. Recovery is possible in many cases, but never guaranteed.</span></p>
-          <p class="text-base"><span class="font-semibold text-paper">For:</span> <span class="text-lgray">law firms, security units, law enforcement.</span></p>
-        </article>
-
-        <article class="bg-charcoal p-6 md:p-7">
-          <p class="font-mono text-sm font-semibold text-signal tracking-[1.4px] mb-3">05</p>
-          <h3 class="font-sans font-bold uppercase text-2xl mb-3">Brand &amp; IP Protection</h3>
-          <p class="text-base text-lgray mb-4">Find counterfeits, impersonation and infringement of your trademarks, domains, copyright and patents.</p>
-          <p class="text-base mb-1"><span class="font-semibold text-paper">Includes:</span> <span class="text-lgray">analysis of illicit websites and apps to identify who runs them; test purchases and site visits; market surveys.</span></p>
-          <p class="text-base"><span class="font-semibold text-paper">For:</span> <span class="text-lgray">businesses, law firms.</span></p>
-        </article>
-
-        <article class="bg-charcoal p-6 md:p-7">
-          <p class="font-mono text-sm font-semibold text-signal tracking-[1.4px] mb-3">06</p>
-          <h3 class="font-sans font-bold uppercase text-2xl mb-3">Security Assessments</h3>
-          <p class="text-base text-lgray mb-4">Vulnerability assessments, penetration tests and red teaming for businesses and agencies, authorized in writing before work starts.</p>
-          <p class="text-base mb-1"><span class="font-semibold text-paper">Includes:</span> <span class="text-lgray">protection against ransomware, business email compromise and phishing; security for remote teams; separate packages for companies and law enforcement agencies.</span></p>
-          <p class="text-base"><span class="font-semibold text-paper">For:</span> <span class="text-lgray">small and medium businesses, security units, agencies.</span></p>
-        </article>
+      <div class="mt-8 border-y border-[#453F39] py-6">
+        <h3 class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-signal">Also available</h3>
+        <ul class="mt-4 grid gap-8 text-base leading-relaxed text-lgray md:grid-cols-3">
+          <li><strong class="block font-bold uppercase text-paper">Geointelligence &amp; OSINT research:</strong><p class="just mt-1">satellite-based analysis and public-source mapping, including DRISH-X for freight and port activity using Copernicus Sentinel-2 data.</p></li>
+          <li><strong class="block font-bold uppercase text-paper">Travel &amp; executive risk intelligence:</strong><p class="just mt-1">situation assessments before and during trips for travelers and company staff.</p></li>
+          <li><strong class="block font-bold uppercase text-paper">Pro bono support:</strong><p class="just mt-1">missing persons, human trafficking tracking and international skip tracing for NGOs and non-profits, selected case by case.</p></li>
+        </ul>
       </div>
 
-      <div class="mt-10 border border-[#453F39] p-6 md:p-8">
-        <p class="font-mono text-sm font-semibold text-signal uppercase tracking-[1.4px] mb-6">Also available</p>
-        <div class="grid md:grid-cols-3 gap-8 text-base">
-          <div>
-            <p class="font-semibold text-paper mb-1">Geointelligence &amp; OSINT Research:</p>
-            <p class="text-lgray">satellite-based analysis and public-source mapping, including freight and port activity using Copernicus Sentinel-2 data.</p>
-          </div>
-          <div>
-            <p class="font-semibold text-paper mb-1">Travel &amp; Executive Risk Intelligence:</p>
-            <p class="text-lgray">situation assessments before and during trips for travelers and company staff.</p>
-          </div>
-          <div>
-            <p class="font-semibold text-paper mb-1">Pro Bono Support:</p>
-            <p class="text-lgray">missing persons, human trafficking tracking and international skip tracing for NGOs and non-profits, selected case by case.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="mt-10 flex flex-col md:flex-row md:items-center md:justify-between gap-6">
-        <p class="max-w-xl text-lg text-lgray">Not sure which service fits? Describe your situation in two lines and we will tell you.</p>
-        <a href="#contact" class="shrink-0 bg-signal text-ink font-mono text-sm font-semibold uppercase tracking-[1.4px] px-5 py-3 hover:bg-paper transition-colors text-center">Request a Consultation</a>
+      <div class="mt-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+        <p class="just max-w-[40rem] text-lg text-lgray">Not sure which service fits? Describe your situation in two lines and we will tell you.</p>
+        <a href="#contact" class="shrink-0 bg-signal px-5 py-3.5 text-center font-mono text-sm font-semibold uppercase tracking-[1.4px] text-ink transition-colors hover:bg-paper">Request a Consultation</a>
       </div>
     </div>
   </section>
 
   <!-- ========================= HOW WE WORK + FAQ ========================= -->
-  <section id="how-we-work" class="bg-paper text-dgray py-20 md:py-28">
-    <div class="max-w-[1440px] mx-auto px-6">
-      <p class="font-mono text-sm font-semibold text-deepred uppercase tracking-[1.4px] mb-4">03 / How We Work</p>
-      <h2 class="font-sans font-bold text-[clamp(2.25rem,6vw,5.1875rem)] uppercase leading-[0.9375] tracking-[-0.055em] text-ink mb-12">
-        From first message<br>to written report<span class="text-signal">.</span>
-      </h2>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 border-t border-wgray pt-10">
-        <div>
-          <p class="font-mono text-sm font-semibold text-deepred tracking-[1.4px] mb-2">1.</p>
-          <h3 class="font-sans font-bold text-xl uppercase mb-2">Tell us.</h3>
-          <p class="text-base">Send a short overview of your situation on Session or LinkedIn, or use the form. Leave sensitive details out of the first message.</p>
-        </div>
-        <div>
-          <p class="font-mono text-sm font-semibold text-deepred tracking-[1.4px] mb-2">2.</p>
-          <h3 class="font-sans font-bold text-xl uppercase mb-2">Scope and quote.</h3>
-          <p class="text-base">We confirm what can be verified, the price and the timeline in writing before work starts. HR checks take 24 to 48 hours. Once we agree, we send you a secure payment link; several payment methods are accepted.</p>
-        </div>
-        <div>
-          <p class="font-mono text-sm font-semibold text-deepred tracking-[1.4px] mb-2">3.</p>
-          <h3 class="font-sans font-bold text-xl uppercase mb-2">Investigate.</h3>
-          <p class="text-base">We work from open sources and lawful methods and log every source.</p>
-        </div>
-        <div>
-          <p class="font-mono text-sm font-semibold text-deepred tracking-[1.4px] mb-2">4.</p>
-          <h3 class="font-sans font-bold text-xl uppercase mb-2">Report.</h3>
-          <p class="text-base">You receive a written report with sources, the confidence of each finding, and what we could not confirm. A call to walk through it is available on request.</p>
-        </div>
+  <section id="how-we-work" class="bg-paper py-16 text-dgray md:py-24" aria-labelledby="how-we-work-title">
+    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
+      <div class="max-w-5xl">
+        <p class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">03 / How We Work</p>
+        <h2 id="how-we-work-title" class="font-sans font-bold uppercase text-[clamp(2.25rem,6.1vw,5.2rem)] leading-[0.9375] tracking-[-0.055em] mt-5 text-ink">From first message<br>to written report<span class="text-signal">.</span></h2>
       </div>
 
-      <p class="mt-10 pt-10 border-t border-wgray text-lg max-w-2xl">
-        Our AI assistant answers first messages at any hour, and a MOKBU investigator replies within 4 hours.
-      </p>
+      <ol class="mt-9 grid divide-y divide-wgray border-y border-wgray md:grid-cols-2 md:divide-y-0 lg:grid-cols-4 lg:divide-x">
+        <li class="py-5 md:px-5 lg:first:pl-0">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-deepred">1.</p>
+          <h3 class="mt-3 text-xl font-bold uppercase text-ink">Tell us.</h3>
+          <p class="just mt-2 text-base leading-relaxed text-dgray">Send a short overview of your situation on Session or LinkedIn, or use the form. Leave sensitive details out of the first message.</p>
+        </li>
+        <li class="py-5 md:px-5 lg:first:pl-0">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-deepred">2.</p>
+          <h3 class="mt-3 text-xl font-bold uppercase text-ink">Scope and quote.</h3>
+          <p class="just mt-2 text-base leading-relaxed text-dgray">We confirm what can be verified, the price and the timeline in writing before work starts. HR checks take 24 to 48 hours. Once we agree, we send you a secure payment link; several payment methods are accepted.</p>
+        </li>
+        <li class="py-5 md:px-5 lg:first:pl-0">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-deepred">3.</p>
+          <h3 class="mt-3 text-xl font-bold uppercase text-ink">Investigate.</h3>
+          <p class="just mt-2 text-base leading-relaxed text-dgray">We work from open sources and lawful methods and log every source.</p>
+        </li>
+        <li class="py-5 md:px-5 lg:first:pl-0">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-deepred">4.</p>
+          <h3 class="mt-3 text-xl font-bold uppercase text-ink">Report.</h3>
+          <p class="just mt-2 text-base leading-relaxed text-dgray">You receive a written report with sources, the confidence of each finding, and what we could not confirm. A call to walk through it is available on request.</p>
+        </li>
+      </ol>
 
-      <div class="mt-16 grid md:grid-cols-[1fr_2fr] gap-10 border-t border-wgray pt-12">
-        <h3 class="font-sans font-bold text-4xl uppercase tracking-[-0.055em] text-ink">FAQ</h3>
-        <div class="divide-y divide-wgray">
+      <p class="just mt-5 text-lg text-dgray">Our AI assistant answers first messages at any hour, and a MOKBU investigator replies within 4 hours.</p>
 
-          <div class="faq-item py-5" data-open="true">
-            <button class="faq-question w-full flex items-center justify-between gap-4 text-left font-semibold text-lg text-ink py-1" aria-expanded="true">
-              <span>1. What can you find out?</span>
-              <span class="faq-symbol text-xl text-deepred shrink-0" aria-hidden="true">−</span>
-            </button>
+      <div class="mt-12 grid gap-4 lg:grid-cols-[1fr_3fr] lg:gap-10">
+        <h3 class="text-4xl font-bold uppercase tracking-[-0.055em] text-ink">FAQ</h3>
+        <div class="border-t border-wgray">
+          <div class="faq-item border-b border-wgray" data-open="true">
+            <h4>
+              <button id="faq-question-0" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="true" aria-controls="faq-answer-0">
+                <span>What can you find out?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">−</span>
+              </button>
+            </h4>
             <div class="faq-panel">
-              <div class="pt-3 text-base">
-                <p>What can be verified from open sources and lawful methods. Every report lists what we could not confirm.</p>
+              <div>
+                <div id="faq-answer-0" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">What can be verified from open sources and lawful methods. Every report lists what we could not confirm.</div>
               </div>
             </div>
           </div>
-
-          <div class="faq-item py-5" data-open="false">
-            <button class="faq-question w-full flex items-center justify-between gap-4 text-left font-semibold text-lg text-ink py-1" aria-expanded="false">
-              <span>2. Do you guarantee results?</span>
-              <span class="faq-symbol text-xl text-deepred shrink-0" aria-hidden="true">+</span>
-            </button>
+          <div class="faq-item border-b border-wgray" data-open="false">
+            <h4>
+              <button id="faq-question-1" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="false" aria-controls="faq-answer-1">
+                <span>Do you guarantee results?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">+</span>
+              </button>
+            </h4>
             <div class="faq-panel">
-              <div class="pt-3 text-base">
-                <p>No. We guarantee a clear method and a written report, not an outcome.</p>
+              <div>
+                <div id="faq-answer-1" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">No. We guarantee a clear method and a written report, not an outcome.</div>
               </div>
             </div>
           </div>
-
-          <div class="faq-item py-5" data-open="false">
-            <button class="faq-question w-full flex items-center justify-between gap-4 text-left font-semibold text-lg text-ink py-1" aria-expanded="false">
-              <span>3. Is my information confidential?</span>
-              <span class="faq-symbol text-xl text-deepred shrink-0" aria-hidden="true">+</span>
-            </button>
+          <div class="faq-item border-b border-wgray" data-open="false">
+            <h4>
+              <button id="faq-question-2" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="false" aria-controls="faq-answer-2">
+                <span>Is my information confidential?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">+</span>
+              </button>
+            </h4>
             <div class="faq-panel">
-              <div class="pt-3 text-base">
-                <p>Yes. We use it only for your case and do not share it, and we can sign an NDA before you send anything. Details are in our <a href="/privacy/" class="underline text-deepred font-semibold">Privacy Policy</a>.</p>
+              <div>
+                <div id="faq-answer-2" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">Yes. We use it only for your case and do not share it, and we can sign an NDA before you send anything. Details are in our <a href="/privacy/" class="font-semibold text-deepred underline">Privacy Policy</a>.</div>
               </div>
             </div>
           </div>
-
-          <div class="faq-item py-5" data-open="false">
-            <button class="faq-question w-full flex items-center justify-between gap-4 text-left font-semibold text-lg text-ink py-1" aria-expanded="false">
-              <span>4. Which countries and languages?</span>
-              <span class="faq-symbol text-xl text-deepred shrink-0" aria-hidden="true">+</span>
-            </button>
+          <div class="faq-item border-b border-wgray" data-open="false">
+            <h4>
+              <button id="faq-question-3" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="false" aria-controls="faq-answer-3">
+                <span>Which countries and languages?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">+</span>
+              </button>
+            </h4>
             <div class="faq-panel">
-              <div class="pt-3 text-base">
-                <p>We work in English and Spanish, with delivery across the Americas and Europe.</p>
+              <div>
+                <div id="faq-answer-3" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">We work in English and Spanish, with delivery across the Americas and Europe.</div>
               </div>
             </div>
           </div>
-
-          <div class="faq-item py-5" data-open="false">
-            <button class="faq-question w-full flex items-center justify-between gap-4 text-left font-semibold text-lg text-ink py-1" aria-expanded="false">
-              <span>5. I think I was scammed. Can you help?</span>
-              <span class="faq-symbol text-xl text-deepred shrink-0" aria-hidden="true">+</span>
-            </button>
+          <div class="faq-item border-b border-wgray" data-open="false">
+            <h4>
+              <button id="faq-question-4" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="false" aria-controls="faq-answer-4">
+                <span>I think I was scammed. Can you help?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">+</span>
+              </button>
+            </h4>
             <div class="faq-panel">
-              <div class="pt-3 text-base">
-                <p>Yes, and the sooner you write, the better. We document what happened, trace what is publicly visible across websites, accounts and blockchains, and tell you honestly what recovery could look like. Many cases can be recovered at least in part and others cannot; we tell you which at the start. Report it to your bank, the platform and the police at the same time.</p>
+              <div>
+                <div id="faq-answer-4" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">Yes, and the sooner you write, the better. We document what happened, trace what is publicly visible across websites, accounts and blockchains, and tell you honestly what recovery could look like. Many cases can be recovered at least in part and others cannot; we tell you which at the start. Report it to your bank, the platform and the police at the same time.</div>
               </div>
             </div>
           </div>
-
         </div>
       </div>
     </div>
   </section>
 
   <!-- ========================= CONTACT ========================= -->
-  <section id="contact" class="bg-ink text-paper py-20 md:py-28">
-    <div class="max-w-[1440px] mx-auto px-6">
-      <p class="font-mono text-sm font-semibold text-signal uppercase tracking-[1.4px] mb-4">04 / Contact</p>
-      <h2 class="font-sans font-bold text-[clamp(2.25rem,6vw,5.1875rem)] uppercase leading-[0.9375] tracking-[-0.055em] mb-4">Get in touch<span class="text-signal">.</span></h2>
-      <p class="text-lgray text-lg max-w-[35ch] mb-12">Contact MOKBU in English or Spanish. Start with a brief overview and leave sensitive case details out of your first message. We reply within 4 hours.</p>
-
-      <div class="grid lg:grid-cols-[1fr_1.4fr] gap-12">
-        <div class="space-y-6 h-fit">
-          <div class="flex items-start gap-3">
-            <span class="w-10 h-10 shrink-0 border border-signal flex items-center justify-center">
-              <svg class="w-5 h-5 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-            </span>
-            <div>
-              <p class="font-semibold text-paper text-sm">Session</p>
-              <p class="font-mono text-xs text-lgray break-all">05000000000000000</p>
-              <p class="text-xs text-lgray">for a private first message</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="w-10 h-10 shrink-0 border border-signal flex items-center justify-center">
-              <svg class="w-5 h-5 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 10v7M7 7v.01M11 17v-4.5a2.5 2.5 0 0 1 5 0V17M11 12.5V17"/></svg>
-            </span>
-            <div>
-              <p class="font-semibold text-paper text-sm">LinkedIn</p>
-              <a href="https://www.linkedin.com/company/mokbu" target="_blank" rel="noopener" class="font-mono text-xs text-lgray hover:text-signal transition-colors">MOKBU Cyber Intelligence ↗</a>
-            </div>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="w-10 h-10 shrink-0 border border-signal flex items-center justify-center">
-              <svg class="w-5 h-5 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1"/></svg>
-            </span>
-            <div>
-              <p class="font-semibold text-paper text-sm">Instagram</p>
-              <a href="https://www.instagram.com/mokbu.intel" target="_blank" rel="noopener" class="font-mono text-xs text-lgray hover:text-signal transition-colors">@mokbu.intel</a>
-            </div>
-          </div>
-        </div>
-
+  <section id="contact" class="bg-ink py-16 text-paper md:py-24" aria-labelledby="contact-title">
+    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
+      <div class="grid gap-12 lg:grid-cols-[1.45fr_1fr] lg:gap-[60px]">
         <div>
-          <form id="contact-form" action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST" class="bg-charcoal border border-[#48453F] p-7 space-y-7" novalidate>
+          <p class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-signal">04 / Contact</p>
+          <h2 id="contact-title" class="font-sans font-bold uppercase text-[clamp(2.25rem,6.1vw,5.2rem)] leading-[0.9375] tracking-[-0.055em] mt-5">Get in touch<span class="text-signal">.</span></h2>
+          <p class="just mt-4 max-w-[35rem] text-lg leading-relaxed text-lgray">Contact MOKBU in English or Spanish. Start with a brief overview and leave sensitive case details out of your first message. We reply within 4 hours.</p>
+
+          <form id="contact-form" action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST" class="mt-8 border border-[#48453F] bg-[#171716] p-7" novalidate>
             <div class="hp-field" aria-hidden="true">
               <label for="f-company">Leave this field empty</label>
               <input id="f-company" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
             </div>
             <input type="hidden" name="_subject" value="New consultation request — mokbu.tech">
 
-            <div class="grid sm:grid-cols-2 gap-5">
+            <div class="grid gap-x-4 gap-y-[18px] sm:grid-cols-2">
               <div class="form-field" data-field="name">
-                <label for="f-name" class="block font-semibold text-xs uppercase tracking-wide mb-2">Name</label>
-                <input id="f-name" name="name" type="text" required class="w-full bg-ink border border-lgray/30 text-paper px-4 py-3 text-sm focus:border-signal outline-none">
-                <p class="form-field-error text-signal text-xs mt-1">Please enter your name.</p>
+                <label for="f-name" class="mb-2 block text-base font-semibold leading-5 text-paper">Name</label>
+                <input id="f-name" name="name" type="text" required autocomplete="name" class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                <p class="form-field-error mt-1 text-sm text-signal">Please enter your name.</p>
               </div>
               <div class="form-field" data-field="email">
-                <label for="f-email" class="block font-semibold text-xs uppercase tracking-wide mb-2">Email</label>
-                <input id="f-email" name="email" type="email" required class="w-full bg-ink border border-lgray/30 text-paper px-4 py-3 text-sm focus:border-signal outline-none">
-                <p class="form-field-error text-signal text-xs mt-1">Please enter a valid email address.</p>
+                <label for="f-email" class="mb-2 block text-base font-semibold leading-5 text-paper">Email</label>
+                <input id="f-email" name="email" type="email" required autocomplete="email" class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                <p class="form-field-error mt-1 text-sm text-signal">Please enter a valid email address.</p>
               </div>
               <div class="form-field" data-field="role">
-                <label for="f-role" class="block font-semibold text-xs uppercase tracking-wide mb-2">I am a</label>
-                <select id="f-role" name="role" required class="w-full bg-ink border border-lgray/30 text-paper px-4 py-3 text-sm focus:border-signal outline-none">
-                  <option value="" selected disabled>Select one</option>
+                <label for="f-role" class="mb-2 block text-base font-semibold leading-5 text-paper">I am a</label>
+                <select id="f-role" name="role" required class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                  <option value="" selected disabled hidden></option>
                   <option>Law firm</option>
                   <option>HR team</option>
                   <option>Business</option>
@@ -436,12 +393,12 @@
                   <option>NGO</option>
                   <option>Individual</option>
                 </select>
-                <p class="form-field-error text-signal text-xs mt-1">Please choose an option.</p>
+                <p class="form-field-error mt-1 text-sm text-signal">Please choose an option.</p>
               </div>
               <div class="form-field" data-field="service">
-                <label for="f-service" class="block font-semibold text-xs uppercase tracking-wide mb-2">Service of interest</label>
-                <select id="f-service" name="service" required class="w-full bg-ink border border-lgray/30 text-paper px-4 py-3 text-sm focus:border-signal outline-none">
-                  <option value="" selected disabled>Select one</option>
+                <label for="f-service" class="mb-2 block text-base font-semibold leading-5 text-paper">Service of interest</label>
+                <select id="f-service" name="service" required class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                  <option value="" selected disabled hidden></option>
                   <option>Fraud &amp; Crypto Investigations</option>
                   <option>Due Diligence &amp; Screening</option>
                   <option>Cyber Threat Intelligence</option>
@@ -450,59 +407,78 @@
                   <option>Security Assessments</option>
                   <option>Not sure</option>
                 </select>
-                <p class="form-field-error text-signal text-xs mt-1">Please choose a service.</p>
+                <p class="form-field-error mt-1 text-sm text-signal">Please choose a service.</p>
               </div>
               <div class="form-field sm:col-span-2" data-field="situation">
-                <label for="f-situation" class="block font-semibold text-xs uppercase tracking-wide mb-2">Your situation in 2 to 3 lines</label>
-                <textarea id="f-situation" name="situation" rows="3" required placeholder="e.g. I received an investment offer and want to verify the company before sending money." class="w-full bg-ink border border-lgray/30 text-paper px-4 py-3 text-sm focus:border-signal outline-none"></textarea>
-                <p class="form-field-error text-signal text-xs mt-1">Please describe your situation.</p>
+                <label for="f-situation" class="mb-2 block text-base font-semibold leading-5 text-paper">Your situation in 2 to 3 lines</label>
+                <textarea id="f-situation" name="situation" rows="3" required class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-[90px] resize-y py-2 leading-6"></textarea>
+                <p class="form-field-error mt-1 text-sm text-signal">Please describe your situation.</p>
               </div>
-              <div class="form-field sm:col-span-2" data-field="language">
-                <label for="f-language" class="block font-semibold text-xs uppercase tracking-wide mb-2">Preferred language</label>
-                <select id="f-language" name="language" required class="w-full bg-ink border border-lgray/30 text-paper px-4 py-3 text-sm focus:border-signal outline-none">
-                  <option value="" selected disabled>Select one</option>
+              <div class="form-field" data-field="language">
+                <label for="f-language" class="mb-2 block text-base font-semibold leading-5 text-paper">Preferred language</label>
+                <select id="f-language" name="language" required class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                  <option value="" selected disabled hidden></option>
                   <option>English</option>
                   <option>Spanish</option>
                 </select>
-                <p class="form-field-error text-signal text-xs mt-1">Please choose a language.</p>
+                <p class="form-field-error mt-1 text-sm text-signal">Please choose a language.</p>
               </div>
             </div>
 
-            <p class="text-xs text-lgray">Do not send passwords, ID numbers or files through this form.</p>
-
-            <button id="form-submit" type="submit" class="bg-signal text-ink font-mono text-sm font-semibold uppercase tracking-[1.4px] px-6 py-3.5 hover:bg-paper transition-colors">Send Request</button>
-
-            <p class="text-xs text-lgray">By sending this request you agree to our <a href="/privacy/" class="underline hover:text-signal">Privacy Policy</a>.</p>
+            <p class="mt-5 text-sm text-lgray">Do not send passwords, ID numbers or files through this form.</p>
+            <button id="form-submit" type="submit" class="mt-5 bg-signal px-5 py-3.5 font-mono text-sm font-semibold uppercase tracking-[1.4px] text-ink transition-colors hover:bg-paper">Send Request</button>
+            <p class="mt-3 text-sm text-lgray">By sending this request you agree to our <a href="/privacy/" class="font-semibold text-paper underline hover:text-signal">Privacy Policy</a></p>
           </form>
-          <p id="form-status" role="status" tabindex="-1" hidden class="bg-charcoal p-6 md:p-8 text-paper text-sm"></p>
+          <p id="form-status" role="status" tabindex="-1" hidden class="mt-8 border border-[#48453F] bg-[#171716] p-7 text-paper"></p>
         </div>
+
+        <ul class="h-fit divide-y divide-[#413e39] border-y border-[#413e39] lg:mt-10">
+          <li class="flex items-center gap-3.5 px-1.5 py-3">
+            <svg class="size-5 shrink-0 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M15.2 9.3c-.5-.9-1.6-1.4-2.9-1.4-1.6 0-2.7.8-2.7 1.9 0 2.9 5.6 1.3 5.6 4.3 0 1.2-1.2 2.1-2.9 2.1-1.4 0-2.5-.6-3.1-1.6"/></svg>
+            <div><p class="text-base font-semibold leading-6 text-paper">Session</p><p class="break-all text-sm leading-5 text-lgray">05xxxxxxxxxxxxxxxx, for a private first message</p></div>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/company/mokbu" target="_blank" rel="noopener" class="flex items-center gap-3.5 px-1.5 py-3 transition-colors hover:text-signal">
+              <svg class="size-5 shrink-0 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V16M8 7.9v.01M11.5 16v-3.1a2 2 0 0 1 4 0V16M11.5 10.5V16"/></svg>
+              <span class="flex-1"><span class="block text-base font-semibold leading-6 text-paper">LinkedIn</span><span class="block text-sm leading-5 text-lgray">MOKBU Cyber Intelligence</span></span>
+              <span class="pr-1 text-signal" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/mokbu.intel" target="_blank" rel="noopener" class="flex items-center gap-3.5 px-1.5 py-3 transition-colors hover:text-signal">
+              <svg class="size-5 shrink-0 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+              <span><span class="block text-base font-semibold leading-6 text-paper">Instagram</span><span class="block text-sm leading-5 text-lgray">@mokbu.intel</span></span>
+            </a>
+          </li>
+        </ul>
       </div>
     </div>
   </section>
 </main>
 
 <!-- ========================= FOOTER ========================= -->
-<footer class="bg-ink text-lgray">
-  <div class="max-w-[1440px] mx-auto px-6 py-14 flex flex-wrap items-center justify-between gap-8">
-    <a href="/" class="inline-flex items-center gap-3 shrink-0">
-      <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
-      <span class="flex flex-col">
-        <span class="wordmark font-condensed font-bold text-[28px] leading-[23.8px] text-paper">MOKBU</span>
-        <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
-      </span>
-    </a>
-
-    <div class="flex flex-col md:flex-row md:items-center gap-4 md:gap-10 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
-      <a href="/privacy/" class="hover:text-signal">Privacy</a>
-      <a href="/terms/" class="hover:text-signal">Terms</a>
-      <a href="/guides/" class="hover:text-signal">Free Guides</a>
-      <span>EN / ES</span>
+<footer class="border-t border-[#413e39] bg-ink text-paper">
+  <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 py-7">
+    <div class="flex flex-wrap items-center justify-between gap-8">
+      <a href="/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
+        <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
+        <span class="flex flex-col">
+          <span class="wordmark font-condensed font-bold text-[28px] leading-[23.8px] text-paper">MOKBU</span>
+          <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
+        </span>
+      </a>
+      <p class="text-sm text-lgray">© 2026 MOKBU Cyber Intelligence</p>
     </div>
-  </div>
 
-  <div class="max-w-[1440px] mx-auto px-6 pb-10 flex flex-col md:flex-row md:items-center md:justify-between gap-3 text-sm border-t border-[#413e39] pt-6">
-    <p class="font-mono">© 2026 MOKBU Cyber Intelligence.</p>
-    <p class="max-w-2xl md:text-right">MOKBU provides intelligence and investigative services based on open sources and technical analysis. Reports are not legal advice.</p>
+    <div class="mt-5 flex flex-col justify-between gap-10 border-t border-[#413e39] pt-3 md:flex-row">
+      <nav aria-label="Footer" class="flex flex-wrap items-center gap-x-5 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
+        <a href="/privacy/" class="inline-flex min-h-11 items-center hover:text-signal">Privacy</a>
+        <a href="/terms/" class="inline-flex min-h-11 items-center hover:text-signal">Terms</a>
+        <a href="/guides/" class="inline-flex min-h-11 items-center hover:text-signal">Free Guides</a>
+        <span class="inline-flex min-h-11 items-center">EN / ES</span>
+      </nav>
+      <p class="max-w-[30.5rem] text-sm leading-[18px] text-lgray">MOKBU provides intelligence and investigative services based on open sources and technical analysis. Reports are not legal advice.</p>
+    </div>
   </div>
 </footer>
 
