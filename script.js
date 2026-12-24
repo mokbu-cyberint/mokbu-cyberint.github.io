@@ -7,6 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initFaqAccordion();
   initTickerToggle();
+  initSessionReveal();
   initContactForm();
 });
 
@@ -135,7 +136,7 @@ function initContactForm() {
         form.hidden = true;
         statusEl.hidden = false;
         statusEl.textContent =
-          'Thank you. We received your request. A MOKBU investigator will reply within 4 hours.';
+          'Thank you. We received your request. A MOKBU investigator will reply within 24 hours.';
         statusEl.focus();
       } else {
         throw new Error('submission failed');
@@ -163,5 +164,46 @@ function initTickerToggle() {
     btn.setAttribute('aria-pressed', String(!paused));
     btn.setAttribute('aria-label', paused ? 'Pause scrolling ticker' : 'Play scrolling ticker');
     track.classList.toggle('paused', !paused);
+  });
+}
+
+/* ---------------------------------------------------------------------------
+   Session ID — not present in the page source; assembled only when the visitor
+   clicks "Show Session ID". 
+--------------------------------------------------------------------------- */
+function initSessionReveal() {
+  const btn = document.getElementById('session-reveal');
+  const line = document.getElementById('session-line');
+  if (!btn || !line) return;
+
+  const PARTS = ['05f16d8cae35b526223193a728aedc', '2a7685997a2347e07340957ef1f395bfa779'];
+
+  btn.addEventListener('click', () => {
+    const id = PARTS.join('');
+    line.textContent = '';
+
+    const code = document.createElement('span');
+    code.className = 'break-all font-mono text-sm text-paper';
+    code.textContent = id;
+
+    const copy = document.createElement('button');
+    copy.type = 'button';
+    copy.className = 'ml-3 font-mono text-sm font-medium uppercase tracking-[1.4px] text-signal underline underline-offset-4 hover:text-paper';
+    copy.textContent = 'Copy';
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(id);
+        copy.textContent = 'Copied';
+      } catch (e) {
+        const range = document.createRange();
+        range.selectNodeContents(code);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        copy.textContent = 'Press Ctrl+C';
+      }
+    });
+
+    line.append(code, copy);
   });
 }
