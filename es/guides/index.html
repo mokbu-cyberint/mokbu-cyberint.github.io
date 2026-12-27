@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guías gratuitas — MOKBU Cyber Intelligence</title>
+<meta name="description" content="Guías gratuitas de MOKBU Cyber Intelligence.">
+<link rel="alternate" hreflang="en" href="https://mokbu.tech/guides/">
+<link rel="alternate" hreflang="es" href="https://mokbu.tech/es/guides/">
+<link rel="alternate" hreflang="x-default" href="https://mokbu.tech/guides/">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="icon" href="/images/favicon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#101010', paper: '#F1EFE8', signal: '#FF5852', deepred: '#A62323',
+          charcoal: '#171716', beige: '#E8E3D9', lgray: '#D3CFC5', dgray: '#3D3935',
+          wgray: '#BCB6AC', graphite: '#28221F',
+        },
+        fontFamily: {
+          sans: ['Barlow', 'sans-serif'],
+          condensed: ['"Barlow Condensed"', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'monospace'],
+        },
+      },
+    },
+  };
+</script>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="bg-ink">
+
+<!-- ========================= HEADER ========================= -->
+<header class="bg-ink text-paper border-b border-[#343432] sticky top-0 z-50">
+  <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 h-[77px] flex items-center justify-between">
+    <a href="/es/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
+      <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
+      <span class="flex flex-col">
+        <span class="wordmark font-condensed font-bold text-[28px] leading-[23.8px] text-paper">MOKBU</span>
+        <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
+      </span>
+    </a>
+
+    <nav class="hidden xl:flex items-center gap-8 font-mono text-sm font-medium tracking-[1.4px] uppercase">
+      <a href="/es/#about" class="hover:text-signal transition-colors">Nosotros</a>
+      <a href="/es/#services" class="hover:text-signal transition-colors">Servicios</a>
+      <a href="/es/#how-we-work" class="hover:text-signal transition-colors">Cómo trabajamos</a>
+      <a href="/es/#contact" class="hover:text-signal transition-colors">Contacto</a>
+    </nav>
+
+    <a href="/es/#contact" class="hidden xl:inline-block border border-[#706B65] text-paper font-mono text-sm font-semibold tracking-[1.4px] uppercase px-6 py-3 hover:border-signal hover:text-signal transition-colors">
+      Solicitar una consulta <span aria-hidden="true">↗</span>
+    </a>
+
+    <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir o cerrar el menú" class="xl:hidden menu-icon w-8 h-6 relative">
+      <span class="bar bar-top absolute left-0 top-0 w-8 h-0.5 bg-paper"></span>
+      <span class="bar bar-mid absolute left-0 top-1/2 -translate-y-1/2 w-8 h-0.5 bg-paper"></span>
+      <span class="bar bar-bottom absolute left-0 bottom-0 w-8 h-0.5 bg-paper"></span>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="xl:hidden border-t border-charcoal">
+    <nav class="flex flex-col font-mono text-sm uppercase tracking-wide px-6 py-4 gap-4">
+      <a href="/es/#about" class="hover:text-signal">Nosotros</a>
+      <a href="/es/#services" class="hover:text-signal">Servicios</a>
+      <a href="/es/#how-we-work" class="hover:text-signal">Cómo trabajamos</a>
+      <a href="/es/#contact" class="hover:text-signal">Contacto</a>
+      <a href="/es/#contact" class="bg-signal text-ink text-center px-5 py-3 font-semibold">Solicitar una consulta</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ========================= FREE GUIDES ========================= -->
+<main class="bg-ink text-paper py-20 md:py-28 min-h-[60vh]">
+  <div class="max-w-[1440px] mx-auto px-6 sm:px-8 lg:px-16">
+    <h1 class="font-sans font-bold text-4xl md:text-5xl lg:text-6xl uppercase leading-[1.05] mb-12">Guías gratuitas<span class="text-signal">.</span></h1>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <article class="bg-charcoal p-6 md:p-7 flex flex-col">
+        <h2 class="font-sans font-bold uppercase text-lg mb-6">Guía de verificación de estafas</h2>
+        <a href="/guides/guia-verificacion-estafas.pdf"
+           class="mt-auto inline-block bg-signal text-ink font-mono text-xs font-semibold uppercase tracking-wide px-5 py-3 text-center hover:bg-paper transition-colors">
+          Descargar PDF
+        </a>
+      </article>
+    </div>
+  </div>
+</main>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="border-t border-[#413e39] bg-ink text-paper">
+  <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 py-7">
+    <div class="flex flex-wrap items-center justify-between gap-8">
+      <a href="/es/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
+        <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
+        <span class="flex flex-col">
+          <span class="wordmark font-condensed font-bold text-[28px] leading-[23.8px] text-paper">MOKBU</span>
+          <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
+        </span>
+      </a>
+      <p class="text-sm text-lgray">© 2026 MOKBU Cyber Intelligence</p>
+    </div>
+
+    <div class="mt-5 flex flex-col justify-between gap-10 border-t border-[#413e39] pt-3 md:flex-row">
+      <nav aria-label="Footer" class="flex flex-wrap items-center gap-x-5 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
+        <a href="/es/privacy/" class="inline-flex min-h-11 items-center hover:text-signal">Privacidad</a>
+        <a href="/es/terms/" class="inline-flex min-h-11 items-center hover:text-signal">Términos</a>
+        <a href="/es/guides/" class="inline-flex min-h-11 items-center hover:text-signal">Guías gratuitas</a>
+        <span class="inline-flex min-h-11 items-center gap-1.5"><a href="/guides/" hreflang="en" lang="en" aria-label="View this site in English" class="hover:text-signal">EN</a><span aria-hidden="true">/</span><span aria-current="page" class="text-signal">ES</span></span>
+      </nav>
+      <p class="max-w-[30.5rem] text-sm leading-[18px] text-lgray">MOKBU presta servicios de inteligencia e investigación basados en fuentes abiertas y análisis técnico. Los informes no constituyen asesoría legal.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>

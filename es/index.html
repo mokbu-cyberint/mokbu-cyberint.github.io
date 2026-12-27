@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MOKBU Cyber Intelligence — Siga la señal</title>
+<meta name="description" content="Inteligencia de fuentes abiertas e investigaciones cibernéticas para bufetes de abogados, empresas, equipos de recursos humanos, unidades de seguridad y particulares. Cada hallazgo incluye su fuente.">
+<link rel="alternate" hreflang="en" href="https://mokbu.tech/">
+<link rel="alternate" hreflang="es" href="https://mokbu.tech/es/">
+<link rel="alternate" hreflang="x-default" href="https://mokbu.tech/">
+<link rel="icon" href="/images/favicon.ico" sizes="any">
+<link rel="icon" href="/images/favicon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="/images/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: '#101010', paper: '#F1EFE8', signal: '#FF5852', deepred: '#A62323',
+          charcoal: '#171716', beige: '#E8E3D9', lgray: '#D3CFC5', dgray: '#3D3935',
+          wgray: '#BCB6AC', graphite: '#28221F',
+        },
+        fontFamily: {
+          sans: ['Barlow', 'sans-serif'],
+          condensed: ['"Barlow Condensed"', 'sans-serif'],
+          mono: ['"IBM Plex Mono"', 'monospace'],
+        },
+      },
+    },
+  };
+</script>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body class="bg-paper">
+
+<!-- ========================= HEADER ========================= -->
+<header class="bg-ink text-paper border-b border-[#343432] sticky top-0 z-50">
+  <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 h-[77px] flex items-center justify-between">
+    <a href="/es/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
+      <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
+      <span class="flex flex-col">
+        <span class="wordmark font-condensed font-bold text-[28px] leading-[23.8px] text-paper">MOKBU</span>
+        <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
+      </span>
+    </a>
+
+    <nav class="hidden xl:flex items-center gap-8 font-mono text-sm font-medium tracking-[1.4px] uppercase">
+      <a href="/es/#about" class="hover:text-signal transition-colors">Nosotros</a>
+      <a href="/es/#services" class="hover:text-signal transition-colors">Servicios</a>
+      <a href="/es/#how-we-work" class="hover:text-signal transition-colors">Cómo trabajamos</a>
+      <a href="/es/#contact" class="hover:text-signal transition-colors">Contacto</a>
+    </nav>
+
+    <a href="/es/#contact" class="hidden xl:inline-block border border-[#706B65] text-paper font-mono text-sm font-semibold tracking-[1.4px] uppercase px-6 py-3 hover:border-signal hover:text-signal transition-colors">
+      Solicitar una consulta <span aria-hidden="true">↗</span>
+    </a>
+
+    <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir o cerrar el menú" class="xl:hidden menu-icon w-8 h-6 relative">
+      <span class="bar bar-top absolute left-0 top-0 w-8 h-0.5 bg-paper"></span>
+      <span class="bar bar-mid absolute left-0 top-1/2 -translate-y-1/2 w-8 h-0.5 bg-paper"></span>
+      <span class="bar bar-bottom absolute left-0 bottom-0 w-8 h-0.5 bg-paper"></span>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="xl:hidden border-t border-charcoal">
+    <nav class="flex flex-col font-mono text-sm uppercase tracking-wide px-6 py-4 gap-4">
+      <a href="/es/#about" class="hover:text-signal">Nosotros</a>
+      <a href="/es/#services" class="hover:text-signal">Servicios</a>
+      <a href="/es/#how-we-work" class="hover:text-signal">Cómo trabajamos</a>
+      <a href="/es/#contact" class="hover:text-signal">Contacto</a>
+      <a href="/es/#contact" class="bg-signal text-ink text-center px-5 py-3 font-semibold">Solicitar una consulta</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- ========================= HERO ========================= -->
+  <section class="hero bg-[#171717] text-paper" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="false">
+      <img src="/images/hero.jpg" alt="Una figura solitaria con abrigo largo camina de noche por una calle lluviosa de la ciudad, iluminada por una única farola" width="1536" height="864" fetchpriority="high">
+    </div>
+
+    <div class="hero-copy mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
+      <p class="mb-6 flex items-center gap-3 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
+        <span class="h-0.5 w-7 shrink-0 bg-signal"></span> MOKBU Cyber Intelligence
+      </p>
+      <h1 id="hero-title" class="font-sans font-bold uppercase text-paper text-[clamp(2.75rem,9.3vw,8.4375rem)] leading-[0.86] tracking-[-0.055em]">
+        Siga<br>la señal<span class="text-signal">.</span>
+      </h1>
+      <p class="mt-7 max-w-[49ch] text-[20px] leading-[1.625] text-paper">
+        Inteligencia de fuentes abiertas e investigaciones cibernéticas para bufetes de abogados, empresas, equipos de recursos humanos, unidades de seguridad y particulares. Cada hallazgo incluye su fuente.
+      </p>
+      <div class="mt-6 flex flex-wrap gap-4">
+        <a href="#services" class="bg-signal px-6 py-3.5 font-mono text-sm font-semibold uppercase tracking-[1.4px] text-ink transition-colors hover:bg-paper">Explorar servicios ↓</a>
+        <a href="#contact" class="border border-lgray bg-ink/65 px-5 py-3.5 font-mono text-sm font-semibold uppercase tracking-[1.4px] text-paper transition-colors hover:border-signal hover:text-signal">Solicitar una consulta</a>
+      </div>
+    </div>
+
+    <p class="hero-badge inline-flex items-center gap-2 border border-[#716C64] bg-ink px-3 py-1.5 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
+      <span class="size-2 shrink-0 bg-signal"></span> OSINT / Investigaciones digitales
+    </p>
+  </section>
+
+  <!-- ========================= TICKER ========================= -->
+  <div class="border-y border-[#413e39] bg-[#131312]">
+    <div class="relative">
+      <div class="overflow-hidden">
+        <div class="ticker-track h-[47px] items-center font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
+          <span class="flex shrink-0 items-center"><span class="px-6">Fraude y cripto</span><span class="text-signal">+</span><span class="px-6">Debida diligencia</span><span class="text-signal">+</span><span class="px-6">Inteligencia de amenazas</span><span class="text-signal">+</span><span class="px-6">Protección de marca</span><span class="text-signal">+</span><span class="px-6">Investigaciones y atribución</span><span class="text-signal">+</span><span class="px-6">Evaluaciones de seguridad</span><span class="text-signal">+</span></span>
+          <span class="flex shrink-0 items-center" aria-hidden="true"><span class="px-6">Fraude y cripto</span><span class="text-signal">+</span><span class="px-6">Debida diligencia</span><span class="text-signal">+</span><span class="px-6">Inteligencia de amenazas</span><span class="text-signal">+</span><span class="px-6">Protección de marca</span><span class="text-signal">+</span><span class="px-6">Investigaciones y atribución</span><span class="text-signal">+</span><span class="px-6">Evaluaciones de seguridad</span><span class="text-signal">+</span></span>
+        </div>
+      </div>
+      <button id="ticker-toggle" type="button" aria-pressed="false" aria-label="Pausar la cinta de texto" class="absolute right-0 top-0 flex h-[47px] w-14 items-center justify-center border-l border-[#413e39] bg-[#131312] text-signal">
+        <svg class="ticker-icon-pause size-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3.5" y="2.5" width="3" height="11"/><rect x="9.5" y="2.5" width="3" height="11"/></svg>
+        <svg class="ticker-icon-play hidden size-4" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========================= ABOUT ========================= -->
+  <section id="about" class="bg-paper py-16 text-dgray md:py-24" aria-labelledby="about-title">
+    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
+      <div class="grid gap-8 lg:grid-cols-[1.1fr_1fr] lg:gap-14">
+        <div>
+          <p class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">01 / Nosotros</p>
+          <h2 id="about-title" class="font-sans font-bold uppercase text-[clamp(2.25rem,6.1vw,5.2rem)] leading-[0.9375] tracking-[-0.055em] mt-5 text-ink">Evidencia, no<br>suposiciones<span class="text-signal">.</span></h2>
+        </div>
+        <div class="max-w-[66ch] space-y-5 text-dgray lg:row-span-2 lg:pt-10">
+          <p class="just border-l-2 border-deepred pl-4 text-2xl font-semibold leading-snug text-ink">¿Es real esta inversión? ¿Podemos confiar en este socio? ¿Qué podría saber ya un atacante sobre nosotros?</p>
+          <p class="just text-lg leading-relaxed">MOKBU es una firma de inteligencia cibernética que trabaja en las Américas y en Europa. Ayudamos a bufetes de abogados, empresas, equipos de recursos humanos, unidades de seguridad y particulares a averiguar qué se puede verificar. Combinamos inteligencia de fuentes abiertas, análisis técnico e investigación de fraudes. Cada informe muestra sus fuentes, distingue lo que respalda la evidencia de lo que aún debe comprobarse y declara sus límites.</p>
+        </div>
+        <div class="lg:self-start">
+          <ul class="grid max-w-[40rem] grid-cols-1 gap-x-6 gap-y-3 border-l-2 border-deepred bg-beige px-5 py-4 sm:grid-cols-2">
+            <li class="flex items-start gap-2 text-base font-semibold leading-snug text-ink"><span class="mt-[0.5em] size-1.5 shrink-0 bg-deepred"></span><span class="text-pretty">NDA disponible a solicitud</span></li>
+            <li class="flex items-start gap-2 text-base font-semibold leading-snug text-ink"><span class="mt-[0.5em] size-1.5 shrink-0 bg-deepred"></span><span class="text-pretty">Inglés y español</span></li>
+            <li class="flex items-start gap-2 text-base font-semibold leading-snug text-ink"><span class="mt-[0.5em] size-1.5 shrink-0 bg-deepred"></span><span class="text-pretty">Trabajo en las Américas y en Europa</span></li>
+            <li class="flex items-start gap-2 text-base font-semibold leading-snug text-ink"><span class="mt-[0.5em] size-1.5 shrink-0 bg-deepred"></span><span class="text-pretty">Fuentes y límites declarados en cada informe</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <ul class="mt-10 grid divide-y divide-wgray border-y border-wgray md:grid-cols-3 md:divide-x md:divide-y-0">
+        <li class="py-5 md:px-5 md:first:pl-0">
+          <span class="block font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">Fuentes visibles:</span>
+          <p class="just mt-1 text-base text-dgray">cada hallazgo enlaza con su origen.</p>
+        </li>
+        <li class="py-5 md:px-5">
+          <span class="block font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">Límites declarados:</span>
+          <p class="just mt-1 text-base text-dgray">indicamos lo que no pudimos confirmar.</p>
+        </li>
+        <li class="py-5 md:px-5 md:last:pr-0">
+          <span class="block font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">Reglas claras:</span>
+          <p class="just mt-1 text-base text-dgray">rechazamos las solicitudes que apunten a personas particulares o les causen daño.</p>
+        </li>
+      </ul>
+
+      <p class="just mt-6 max-w-4xl text-lg leading-relaxed text-dgray">Nuestro equipo participa en las jornadas de búsqueda OSINT (<em>search parties</em>) de Trace Labs, que ayudan a encontrar a personas desaparecidas. También dedicamos parte de nuestra capacidad a apoyo pro bono para ONG y organizaciones sin fines de lucro.</p>
+
+      <div class="mt-10 grid gap-4 border-l-2 border-deepred bg-beige p-7 lg:grid-cols-[1fr_3fr]">
+        <h3 class="text-xl font-bold text-ink">Lo que no haremos</h3>
+        <ul class="just max-w-[42.5rem] list-disc space-y-2 pl-5 text-base leading-relaxed text-dgray">
+          <li>No prometemos encontrar a nadie ni nada. Le decimos qué respalda la evidencia.</li>
+          <li>No aceptamos casos cuyo fin sea acosar, perseguir o exponer a personas particulares.</li>
+          <li>En muchos casos los fondos pueden rastrearse y recuperarse, al menos en parte, y cuanto antes nos contacte, más evidencia se podrá preservar. Le indicamos desde el inicio qué tipo de caso parece ser el suyo. No prometemos la recuperación, porque ninguna firma honesta puede hacerlo.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= SERVICES ========================= -->
+  <section id="services" class="bg-ink py-16 text-paper md:py-24" aria-labelledby="services-title">
+    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
+      <p class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-signal">02 / Servicios</p>
+      <h2 id="services-title" class="font-sans font-bold uppercase text-[clamp(2.25rem,6.1vw,5.2rem)] leading-[0.9375] tracking-[-0.055em] mt-5">Qué hacemos<span class="text-signal">.</span></h2>
+      <p class="just mt-5 text-lg text-lgray">Seis líneas de servicio, un solo método: fuentes visibles, límites declarados.</p>
+
+      <ol class="mt-10 grid gap-px border border-[#453F39] bg-[#453F39] sm:grid-cols-2 lg:grid-cols-3">
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">01</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Investigaciones de fraude y criptomonedas</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Investigamos presuntas estafas, fraudes de inversión y movimientos de criptomonedas. Rastreamos las cuentas, los sitios web y la actividad pública de blockchain relacionados, y documentamos lo que demuestra la evidencia.</p>
+            <p class="just"><strong class="font-bold text-paper">Incluye:</strong> redes de fraude y esquemas de inversión corporativos; fraude en seguros de viaje; controles contra el lavado de dinero (AML) y de conocimiento del cliente (KYC); rastreo de transacciones ilícitas con criptomonedas; derivación de casos penales a las autoridades.</p>
+            <p class="just"><strong class="font-bold text-paper">Para:</strong> particulares que verifican antes de pagar, empresas, bufetes de abogados y unidades de seguridad.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">02</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Debida diligencia y verificación de antecedentes</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Verificamos a personas y empresas antes de que usted se comprometa: candidatos, directivos, socios comerciales y oportunidades de inversión.</p>
+            <p class="just"><strong class="font-bold text-paper">Incluye:</strong> verificación de empleo, formación académica, credenciales y licencias; debida diligencia de directivos; revisión de amenazas internas y de exposición de datos empresariales.</p>
+            <p class="just"><strong class="font-bold text-paper">Plazo de entrega:</strong> verificaciones de recursos humanos en 24 a 48 horas.</p>
+            <p class="just"><strong class="font-bold text-paper">Para:</strong> equipos de recursos humanos, bufetes de abogados, empresas y particulares.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">03</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Inteligencia de ciberamenazas</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Monitoreamos fuentes públicas y la dark web en busca de amenazas para su organización, y le mostramos qué información suya ya está expuesta en línea.</p>
+            <p class="just"><strong class="font-bold text-paper">Incluye:</strong> informes de amenazas para su sector; investigación y monitoreo de la dark web; revisiones de exposición de datos; monitoreo de filtraciones y eliminación de datos.</p>
+            <p class="just"><strong class="font-bold text-paper">Para:</strong> empresas, unidades de seguridad y particulares.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">04</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Investigaciones y atribución</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Vinculamos identidades e infraestructura en línea con actores del mundo real, y rastreamos activos ocultos, cuando la evidencia lo respalda.</p>
+            <p class="just"><strong class="font-bold text-paper">Incluye:</strong> atribución de actores de amenazas; mapeo de direcciones IP, dominios y alojamientos maliciosos; rastreo de activos y apoyo a los esfuerzos de recuperación. La recuperación es posible en muchos casos, pero nunca está garantizada.</p>
+            <p class="just"><strong class="font-bold text-paper">Para:</strong> bufetes de abogados, unidades de seguridad y fuerzas del orden.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">05</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Protección de marca y propiedad intelectual</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Detectamos falsificaciones, suplantación e infracciones de sus marcas, dominios, derechos de autor y patentes.</p>
+            <p class="just"><strong class="font-bold text-paper">Incluye:</strong> análisis de sitios web y aplicaciones ilícitos para identificar a quienes los operan; compras de prueba y visitas de verificación; estudios de mercado.</p>
+            <p class="just"><strong class="font-bold text-paper">Para:</strong> empresas y bufetes de abogados.</p>
+          </div>
+        </li>
+        <li class="bg-[#171716] p-5 sm:p-7">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-signal">06</p>
+          <h3 class="mt-3 text-2xl font-bold uppercase leading-tight text-paper">Evaluaciones de seguridad</h3>
+          <div class="mt-3 space-y-3 text-base leading-relaxed text-lgray">
+            <p class="just">Evaluaciones de vulnerabilidades, pruebas de penetración y ejercicios de <em>red team</em> para empresas y organismos, autorizados por escrito antes de iniciar cualquier trabajo.</p>
+            <p class="just"><strong class="font-bold text-paper">Incluye:</strong> protección contra ransomware, compromiso de correo empresarial (BEC) y phishing; seguridad para equipos remotos; paquetes distintos para empresas y para organismos de las fuerzas del orden.</p>
+            <p class="just"><strong class="font-bold text-paper">Para:</strong> pequeñas y medianas empresas, unidades de seguridad y organismos.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="mt-8 border-y border-[#453F39] py-6">
+        <h3 class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-signal">También disponible</h3>
+        <ul class="mt-4 grid gap-8 text-base leading-relaxed text-lgray md:grid-cols-3">
+          <li><strong class="block font-bold uppercase text-paper">Geointeligencia e investigación OSINT:</strong><p class="just mt-1">análisis satelital y mapeo de fuentes públicas, incluido DRISH-X para la actividad de carga y portuaria con datos de Copernicus Sentinel-2.</p></li>
+          <li><strong class="block font-bold uppercase text-paper">Inteligencia de riesgos para viajes y directivos:</strong><p class="just mt-1">evaluaciones de la situación antes y durante los viajes, para viajeros y personal de la empresa.</p></li>
+          <li><strong class="block font-bold uppercase text-paper">Apoyo pro bono:</strong><p class="just mt-1">personas desaparecidas, seguimiento de la trata de personas y localización internacional de personas para ONG y organizaciones sin fines de lucro, seleccionados caso por caso.</p></li>
+        </ul>
+      </div>
+
+      <div class="mt-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+        <p class="just max-w-[40rem] text-lg text-lgray">¿No sabe qué servicio le conviene? Describa su situación en dos líneas y se lo diremos.</p>
+        <a href="#contact" class="shrink-0 bg-signal px-5 py-3.5 text-center font-mono text-sm font-semibold uppercase tracking-[1.4px] text-ink transition-colors hover:bg-paper">Solicitar una consulta</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= HOW WE WORK + FAQ ========================= -->
+  <section id="how-we-work" class="bg-paper py-16 text-dgray md:py-24" aria-labelledby="how-we-work-title">
+    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
+      <div class="max-w-5xl">
+        <p class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-deepred">03 / Cómo trabajamos</p>
+        <h2 id="how-we-work-title" class="font-sans font-bold uppercase text-[clamp(2.25rem,6.1vw,5.2rem)] leading-[0.9375] tracking-[-0.055em] mt-5 text-ink">Del primer mensaje<br>al informe escrito<span class="text-signal">.</span></h2>
+      </div>
+
+      <ol class="mt-9 grid divide-y divide-wgray border-y border-wgray md:grid-cols-2 md:divide-y-0 lg:grid-cols-4 lg:divide-x">
+        <li class="py-5 md:px-5 lg:first:pl-0">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-deepred">1.</p>
+          <h3 class="mt-3 text-xl font-bold uppercase text-ink">Cuéntenos.</h3>
+          <p class="just mt-2 text-base leading-relaxed text-dgray">Envíe un breve resumen de su situación por Session o LinkedIn, o utilice el formulario. No incluya detalles sensibles en el primer mensaje.</p>
+        </li>
+        <li class="py-5 md:px-5 lg:first:pl-0">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-deepred">2.</p>
+          <h3 class="mt-3 text-xl font-bold uppercase text-ink">Alcance y cotización.</h3>
+          <p class="just mt-2 text-base leading-relaxed text-dgray">Confirmamos por escrito qué se puede verificar, el precio y el plazo antes de empezar. Las verificaciones de recursos humanos tardan de 24 a 48 horas. Una vez de acuerdo, le enviamos un enlace de pago seguro; se aceptan varios métodos de pago.</p>
+        </li>
+        <li class="py-5 md:px-5 lg:first:pl-0">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-deepred">3.</p>
+          <h3 class="mt-3 text-xl font-bold uppercase text-ink">Investigación.</h3>
+          <p class="just mt-2 text-base leading-relaxed text-dgray">Trabajamos con fuentes abiertas y métodos lícitos, y registramos cada fuente.</p>
+        </li>
+        <li class="py-5 md:px-5 lg:first:pl-0">
+          <p class="font-mono text-sm font-semibold tracking-[1.4px] text-deepred">4.</p>
+          <h3 class="mt-3 text-xl font-bold uppercase text-ink">Informe.</h3>
+          <p class="just mt-2 text-base leading-relaxed text-dgray">Usted recibe un informe escrito con las fuentes, el nivel de confianza de cada hallazgo y lo que no pudimos confirmar. Si lo desea, podemos hacer una llamada para repasarlo.</p>
+        </li>
+      </ol>
+
+      <p class="just mt-5 text-lg text-dgray">Nuestro asistente de IA responde los primeros mensajes a cualquier hora, y un investigador de MOKBU responde en un plazo de 4 horas.</p>
+
+      <div class="mt-12 grid gap-4 lg:grid-cols-[1fr_3fr] lg:gap-10">
+        <h3 class="text-4xl font-bold uppercase tracking-[-0.055em] text-ink">Preguntas frecuentes</h3>
+        <div class="border-t border-wgray">
+          <div class="faq-item border-b border-wgray" data-open="true">
+            <h4>
+              <button id="faq-question-0" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="true" aria-controls="faq-answer-0">
+                <span>¿Qué pueden averiguar?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">−</span>
+              </button>
+            </h4>
+            <div class="faq-panel">
+              <div>
+                <div id="faq-answer-0" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">Lo que puede verificarse a partir de fuentes abiertas y métodos lícitos. Cada informe enumera lo que no pudimos confirmar.</div>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item border-b border-wgray" data-open="false">
+            <h4>
+              <button id="faq-question-1" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="false" aria-controls="faq-answer-1">
+                <span>¿Garantizan resultados?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">+</span>
+              </button>
+            </h4>
+            <div class="faq-panel">
+              <div>
+                <div id="faq-answer-1" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">No. Garantizamos un método claro y un informe escrito, no un resultado.</div>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item border-b border-wgray" data-open="false">
+            <h4>
+              <button id="faq-question-2" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="false" aria-controls="faq-answer-2">
+                <span>¿Mi información es confidencial?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">+</span>
+              </button>
+            </h4>
+            <div class="faq-panel">
+              <div>
+                <div id="faq-answer-2" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">Sí. La usamos únicamente para su caso y no la compartimos, y podemos firmar un NDA antes de que usted envíe cualquier cosa. Los detalles están en nuestra <a href="/es/privacy/" class="font-semibold text-deepred underline">Política de privacidad</a>.</div>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item border-b border-wgray" data-open="false">
+            <h4>
+              <button id="faq-question-3" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="false" aria-controls="faq-answer-3">
+                <span>¿Qué países e idiomas cubren?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">+</span>
+              </button>
+            </h4>
+            <div class="faq-panel">
+              <div>
+                <div id="faq-answer-3" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">Trabajamos en inglés y en español, con entrega en las Américas y en Europa.</div>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item border-b border-wgray" data-open="false">
+            <h4>
+              <button id="faq-question-4" class="faq-question flex min-h-14 w-full items-center justify-between gap-4 px-1 py-3 text-left text-lg font-semibold text-ink" aria-expanded="false" aria-controls="faq-answer-4">
+                <span>Creo que me estafaron. ¿Pueden ayudarme?</span>
+                <span class="faq-symbol shrink-0 text-xl text-deepred" aria-hidden="true">+</span>
+              </button>
+            </h4>
+            <div class="faq-panel">
+              <div>
+                <div id="faq-answer-4" class="just max-w-[600px] px-1 pb-5 text-base leading-relaxed text-dgray">Sí, y cuanto antes nos escriba, mejor. Documentamos lo ocurrido, rastreamos lo que es públicamente visible en sitios web, cuentas y blockchains, y le decimos con honestidad cómo podría ser la recuperación. Muchos casos pueden recuperarse al menos en parte y otros no; le indicamos desde el principio en qué grupo está el suyo. Informe de lo ocurrido a su banco, a la plataforma y a la policía al mismo tiempo.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CONTACT ========================= -->
+  <section id="contact" class="bg-ink py-16 text-paper md:py-24" aria-labelledby="contact-title">
+    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
+      <div class="grid gap-12 lg:grid-cols-[1.45fr_1fr] lg:gap-[60px]">
+        <div>
+          <p class="font-mono text-sm font-semibold uppercase tracking-[1.4px] text-signal">04 / Contacto</p>
+          <h2 id="contact-title" class="font-sans font-bold uppercase text-[clamp(2.25rem,6.1vw,5.2rem)] leading-[0.9375] tracking-[-0.055em] mt-5">Contáctenos<span class="text-signal">.</span></h2>
+          <p class="just mt-4 max-w-[35rem] text-lg leading-relaxed text-lgray">Contacte con MOKBU en inglés o en español. Comience con un breve resumen y no incluya detalles sensibles del caso en su primer mensaje. Respondemos en un plazo de 4 horas.</p>
+
+          <form id="contact-form" action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST" class="mt-8 border border-[#48453F] bg-[#171716] p-7" novalidate>
+            <div class="hp-field" aria-hidden="true">
+              <label for="f-company">Deje este campo vacío</label>
+              <input id="f-company" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
+            </div>
+            <input type="hidden" name="_subject" value="Nueva solicitud de consulta (ES) — mokbu.tech">
+
+            <div class="grid gap-x-4 gap-y-[18px] sm:grid-cols-2">
+              <div class="form-field" data-field="name">
+                <label for="f-name" class="mb-2 block text-base font-semibold leading-5 text-paper">Nombre</label>
+                <input id="f-name" name="name" type="text" required autocomplete="name" class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                <p class="form-field-error mt-1 text-sm text-signal">Por favor, escriba su nombre.</p>
+              </div>
+              <div class="form-field" data-field="email">
+                <label for="f-email" class="mb-2 block text-base font-semibold leading-5 text-paper">Correo electrónico</label>
+                <input id="f-email" name="email" type="email" required autocomplete="email" class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                <p class="form-field-error mt-1 text-sm text-signal">Por favor, escriba una dirección de correo electrónico válida.</p>
+              </div>
+              <div class="form-field" data-field="role">
+                <label for="f-role" class="mb-2 block text-base font-semibold leading-5 text-paper">Escribo como</label>
+                <select id="f-role" name="role" required class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                  <option value="" selected disabled hidden></option>
+                  <option>Bufete de abogados</option>
+                  <option>Equipo de recursos humanos</option>
+                  <option>Empresa</option>
+                  <option>Unidad de seguridad o fuerzas del orden</option>
+                  <option>ONG</option>
+                  <option>Particular</option>
+                </select>
+                <p class="form-field-error mt-1 text-sm text-signal">Por favor, elija una opción.</p>
+              </div>
+              <div class="form-field" data-field="service">
+                <label for="f-service" class="mb-2 block text-base font-semibold leading-5 text-paper">Servicio de interés</label>
+                <select id="f-service" name="service" required class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                  <option value="" selected disabled hidden></option>
+                  <option>Investigaciones de fraude y criptomonedas</option>
+                  <option>Debida diligencia y verificación de antecedentes</option>
+                  <option>Inteligencia de ciberamenazas</option>
+                  <option>Investigaciones y atribución</option>
+                  <option>Protección de marca y propiedad intelectual</option>
+                  <option>Evaluaciones de seguridad</option>
+                  <option>Aún no lo sé</option>
+                </select>
+                <p class="form-field-error mt-1 text-sm text-signal">Por favor, elija un servicio.</p>
+              </div>
+              <div class="form-field sm:col-span-2" data-field="situation">
+                <label for="f-situation" class="mb-2 block text-base font-semibold leading-5 text-paper">Su situación en 2 o 3 líneas</label>
+                <textarea id="f-situation" name="situation" rows="3" required class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-[90px] resize-y py-2 leading-6"></textarea>
+                <p class="form-field-error mt-1 text-sm text-signal">Por favor, describa su situación.</p>
+              </div>
+              <div class="form-field" data-field="language">
+                <label for="f-language" class="mb-2 block text-base font-semibold leading-5 text-paper">Idioma preferido</label>
+                <select id="f-language" name="language" required class="w-full border border-lgray bg-ink px-3 text-base text-paper outline-none focus:border-signal h-11">
+                  <option value="" selected disabled hidden></option>
+                  <option>Inglés</option>
+                  <option>Español</option>
+                </select>
+                <p class="form-field-error mt-1 text-sm text-signal">Por favor, elija un idioma.</p>
+              </div>
+            </div>
+
+            <p class="mt-5 text-sm text-lgray">No envíe contraseñas, números de identificación ni archivos a través de este formulario.</p>
+            <button id="form-submit" type="submit" class="mt-5 bg-signal px-5 py-3.5 font-mono text-sm font-semibold uppercase tracking-[1.4px] text-ink transition-colors hover:bg-paper">Enviar solicitud</button>
+            <p class="mt-3 text-sm text-lgray">Al enviar esta solicitud, usted acepta nuestra <a href="/es/privacy/" class="font-semibold text-paper underline hover:text-signal">Política de privacidad</a></p>
+          </form>
+          <p id="form-status" role="status" tabindex="-1" hidden class="mt-8 border border-[#48453F] bg-[#171716] p-7 text-paper"></p>
+        </div>
+
+        <ul class="h-fit divide-y divide-[#413e39] border-y border-[#413e39] lg:mt-10">
+          <li class="flex items-center gap-3.5 px-1.5 py-3">
+            <svg class="size-5 shrink-0 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M15.2 9.3c-.5-.9-1.6-1.4-2.9-1.4-1.6 0-2.7.8-2.7 1.9 0 2.9 5.6 1.3 5.6 4.3 0 1.2-1.2 2.1-2.9 2.1-1.4 0-2.5-.6-3.1-1.6"/></svg>
+            <div><p class="text-base font-semibold leading-6 text-paper">Session</p><p id="session-line" class="text-sm leading-5 text-lgray"><button id="session-reveal" type="button" class="font-mono text-sm font-medium uppercase tracking-[1.4px] text-signal underline underline-offset-4 hover:text-paper">Mostrar ID de Session</button> <span id="session-note">para un primer mensaje privado</span></p></div>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/company/mokbu" target="_blank" rel="noopener" class="flex items-center gap-3.5 px-1.5 py-3 transition-colors hover:text-signal">
+              <svg class="size-5 shrink-0 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V16M8 7.9v.01M11.5 16v-3.1a2 2 0 0 1 4 0V16M11.5 10.5V16"/></svg>
+              <span class="flex-1"><span class="block text-base font-semibold leading-6 text-paper">LinkedIn</span><span class="block text-sm leading-5 text-lgray">MOKBU Cyber Intelligence</span></span>
+              <span class="pr-1 text-signal" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/mokbu.intel" target="_blank" rel="noopener" class="flex items-center gap-3.5 px-1.5 py-3 transition-colors hover:text-signal">
+              <svg class="size-5 shrink-0 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
+              <span><span class="block text-base font-semibold leading-6 text-paper">Instagram</span><span class="block text-sm leading-5 text-lgray">@mokbu.intel</span></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="border-t border-[#413e39] bg-ink text-paper">
+  <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 py-7">
+    <div class="flex flex-wrap items-center justify-between gap-8">
+      <a href="/es/" class="inline-flex min-h-11 w-fit items-center gap-3 shrink-0">
+        <img src="/images/logo-96.png" alt="MOKBU" width="42" height="42" class="size-[42px] shrink-0">
+        <span class="flex flex-col">
+          <span class="wordmark font-condensed font-bold text-[28px] leading-[23.8px] text-paper">MOKBU</span>
+          <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
+        </span>
+      </a>
+      <p class="text-sm text-lgray">© 2026 MOKBU Cyber Intelligence</p>
+    </div>
+
+    <div class="mt-5 flex flex-col justify-between gap-10 border-t border-[#413e39] pt-3 md:flex-row">
+      <nav aria-label="Footer" class="flex flex-wrap items-center gap-x-5 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
+        <a href="/es/privacy/" class="inline-flex min-h-11 items-center hover:text-signal">Privacidad</a>
+        <a href="/es/terms/" class="inline-flex min-h-11 items-center hover:text-signal">Términos</a>
+        <a href="/es/guides/" class="inline-flex min-h-11 items-center hover:text-signal">Guías gratuitas</a>
+        <span class="inline-flex min-h-11 items-center gap-1.5"><a href="/" hreflang="en" lang="en" aria-label="View this site in English" class="hover:text-signal">EN</a><span aria-hidden="true">/</span><span aria-current="page" class="text-signal">ES</span></span>
+      </nav>
+      <p class="max-w-[30.5rem] text-sm leading-[18px] text-lgray">MOKBU presta servicios de inteligencia e investigación basados en fuentes abiertas y análisis técnico. Los informes no constituyen asesoría legal.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>

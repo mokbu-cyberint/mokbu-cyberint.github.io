@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MOKBU Cyber Intelligence — Follow the Signal</title>
 <meta name="description" content="Open-source intelligence and cyber investigations for law firms, businesses, HR teams, security units and individuals. Every finding comes with its source.">
+<link rel="alternate" hreflang="en" href="https://mokbu.tech/">
+<link rel="alternate" hreflang="es" href="https://mokbu.tech/es/">
+<link rel="alternate" hreflang="x-default" href="https://mokbu.tech/">
 <link rel="icon" href="/images/favicon.ico" sizes="any">
 <link rel="icon" href="/images/favicon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="/images/favicon-180.png">
@@ -45,25 +48,25 @@
       </span>
     </a>
 
-    <nav class="hidden md:flex items-center gap-8 font-mono text-sm font-medium tracking-[1.4px] uppercase">
+    <nav class="hidden xl:flex items-center gap-8 font-mono text-sm font-medium tracking-[1.4px] uppercase">
       <a href="/#about" class="hover:text-signal transition-colors">About Us</a>
       <a href="/#services" class="hover:text-signal transition-colors">Services</a>
       <a href="/#how-we-work" class="hover:text-signal transition-colors">How We Work</a>
       <a href="/#contact" class="hover:text-signal transition-colors">Contact</a>
     </nav>
 
-    <a href="/#contact" class="hidden md:inline-block border border-[#706B65] text-paper font-mono text-sm font-semibold tracking-[1.4px] uppercase px-6 py-3 hover:border-signal hover:text-signal transition-colors">
+    <a href="/#contact" class="hidden xl:inline-block border border-[#706B65] text-paper font-mono text-sm font-semibold tracking-[1.4px] uppercase px-6 py-3 hover:border-signal hover:text-signal transition-colors">
       Request a Consultation <span aria-hidden="true">↗</span>
     </a>
 
-    <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu" class="md:hidden menu-icon w-8 h-6 relative">
+    <button id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle menu" class="xl:hidden menu-icon w-8 h-6 relative">
       <span class="bar bar-top absolute left-0 top-0 w-8 h-0.5 bg-paper"></span>
       <span class="bar bar-mid absolute left-0 top-1/2 -translate-y-1/2 w-8 h-0.5 bg-paper"></span>
       <span class="bar bar-bottom absolute left-0 bottom-0 w-8 h-0.5 bg-paper"></span>
     </button>
   </div>
 
-  <div id="mobile-menu" class="md:hidden border-t border-charcoal">
+  <div id="mobile-menu" class="xl:hidden border-t border-charcoal">
     <nav class="flex flex-col font-mono text-sm uppercase tracking-wide px-6 py-4 gap-4">
       <a href="/#about" class="hover:text-signal">About Us</a>
       <a href="/#services" class="hover:text-signal">Services</a>
@@ -76,11 +79,12 @@
 
 <main>
   <!-- ========================= HERO ========================= -->
-  <section class="relative isolate flex min-h-[calc(100svh-77px-48px)] flex-col justify-center overflow-hidden bg-[#171717] text-paper">
-    <img src="/images/hero.jpg" alt="A lone figure in a long coat walking down a rain-soaked city street at night, lit by a single street lamp" class="absolute inset-0 -z-20 size-full object-cover grayscale">
-    <div class="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(16,16,16,0.97)_0%,rgba(16,16,16,0.88)_35%,rgba(16,16,16,0.45)_70%,rgba(16,16,16,0.2)_100%)]"></div>
+  <section class="hero bg-[#171717] text-paper" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="false">
+      <img src="/images/hero.jpg" alt="A lone figure in a long coat walking down a rain-soaked city street at night, lit by a single street lamp" width="1536" height="864" fetchpriority="high">
+    </div>
 
-    <div class="mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16 py-16 pb-28 md:py-[86px]">
+    <div class="hero-copy mx-auto w-full max-w-[1440px] px-6 sm:px-8 lg:px-16">
       <p class="mb-6 flex items-center gap-3 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
         <span class="h-0.5 w-7 shrink-0 bg-signal"></span> MOKBU Cyber Intelligence
       </p>
@@ -96,7 +100,7 @@
       </div>
     </div>
 
-    <p class="absolute bottom-8 right-6 inline-flex items-center gap-2 border border-[#716C64] bg-ink px-3 py-1.5 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper sm:right-8 lg:right-16">
+    <p class="hero-badge inline-flex items-center gap-2 border border-[#716C64] bg-ink px-3 py-1.5 font-mono text-sm font-medium uppercase tracking-[1.4px] text-paper">
       <span class="size-2 shrink-0 bg-signal"></span> OSINT / Digital Investigations
     </p>
   </section>
@@ -437,16 +441,16 @@
             <div><p class="text-base font-semibold leading-6 text-paper">Session</p><p id="session-line" class="text-sm leading-5 text-lgray"><button id="session-reveal" type="button" class="font-mono text-sm font-medium uppercase tracking-[1.4px] text-signal underline underline-offset-4 hover:text-paper">Show Session ID</button> <span id="session-note">for a private first message</span></p></div>
           </li>
           <li>
-            <a href="https://www.linkedin.com/in/mokbu" target="_blank" rel="noopener" class="flex items-center gap-3.5 px-1.5 py-3 transition-colors hover:text-signal">
+            <a href="https://www.linkedin.com/company/mokbu" target="_blank" rel="noopener" class="flex items-center gap-3.5 px-1.5 py-3 transition-colors hover:text-signal">
               <svg class="size-5 shrink-0 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M8 10.5V16M8 7.9v.01M11.5 16v-3.1a2 2 0 0 1 4 0V16M11.5 10.5V16"/></svg>
               <span class="flex-1"><span class="block text-base font-semibold leading-6 text-paper">LinkedIn</span><span class="block text-sm leading-5 text-lgray">MOKBU Cyber Intelligence</span></span>
               <span class="pr-1 text-signal" aria-hidden="true">↗</span>
             </a>
           </li>
           <li>
-            <a href="https://www.instagram.com/mokbucyber" target="_blank" rel="noopener" class="flex items-center gap-3.5 px-1.5 py-3 transition-colors hover:text-signal">
+            <a href="https://www.instagram.com/mokbu.intel" target="_blank" rel="noopener" class="flex items-center gap-3.5 px-1.5 py-3 transition-colors hover:text-signal">
               <svg class="size-5 shrink-0 text-signal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>
-              <span><span class="block text-base font-semibold leading-6 text-paper">Instagram</span><span class="block text-sm leading-5 text-lgray">@mokbucyber</span></span>
+              <span><span class="block text-base font-semibold leading-6 text-paper">Instagram</span><span class="block text-sm leading-5 text-lgray">@mokbu.intel</span></span>
             </a>
           </li>
         </ul>
@@ -466,7 +470,7 @@
           <span class="mt-0.5 text-sm font-semibold leading-[17.5px] tracking-[0.42px] text-[#BEBBB4]">CYBER INTELLIGENCE</span>
         </span>
       </a>
-      <p class="text-sm text-lgray">© 2027 MOKBU Cyber Intelligence</p>
+      <p class="text-sm text-lgray">© 2026 MOKBU Cyber Intelligence</p>
     </div>
 
     <div class="mt-5 flex flex-col justify-between gap-10 border-t border-[#413e39] pt-3 md:flex-row">
@@ -474,7 +478,7 @@
         <a href="/privacy/" class="inline-flex min-h-11 items-center hover:text-signal">Privacy</a>
         <a href="/terms/" class="inline-flex min-h-11 items-center hover:text-signal">Terms</a>
         <a href="/guides/" class="inline-flex min-h-11 items-center hover:text-signal">Free Guides</a>
-        <span class="inline-flex min-h-11 items-center">EN / ES</span>
+        <span class="inline-flex min-h-11 items-center gap-1.5"><span aria-current="page" class="text-signal">EN</span><span aria-hidden="true">/</span><a href="/es/" hreflang="es" lang="es" aria-label="Ver este sitio en español" class="hover:text-signal">ES</a></span>
       </nav>
       <p class="max-w-[30.5rem] text-sm leading-[18px] text-lgray">MOKBU provides intelligence and investigative services based on open sources and technical analysis. Reports are not legal advice.</p>
     </div>

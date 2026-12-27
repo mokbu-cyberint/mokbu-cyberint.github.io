@@ -3,6 +3,24 @@
 // Vanilla JS, no build step.
 // =============================================================================
 
+// Language: strings that live in JavaScript follow the page's <html lang>.
+const ES = document.documentElement.lang === 'es';
+const T = ES ? {
+  sending: 'ENVIANDO…',
+  send: 'ENVIAR SOLICITUD',
+  success: 'Gracias. Hemos recibido su solicitud. Un investigador de MOKBU le responderá en un plazo de 4 horas.',
+  error: 'Algo salió mal al enviar su solicitud. Inténtelo de nuevo o escríbanos por Session o LinkedIn.',
+  copy: 'Copiar', copied: 'Copiado', pressCopy: 'Pulse Ctrl+C',
+  pause: 'Pausar la cinta de texto', play: 'Reanudar la cinta de texto',
+} : {
+  sending: 'SENDING…',
+  send: 'SEND REQUEST',
+  success: 'Thank you. We received your request. A MOKBU investigator will reply within 4 hours.',
+  error: 'Something went wrong sending your request. Please try again, or reach us on Session or LinkedIn.',
+  copy: 'Copy', copied: 'Copied', pressCopy: 'Press Ctrl+C',
+  pause: 'Pause scrolling ticker', play: 'Play scrolling ticker',
+};
+
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initFaqAccordion();
@@ -122,7 +140,7 @@ function initContactForm() {
     }
 
     submitBtn.disabled = true;
-    submitBtn.textContent = 'SENDING…';
+    submitBtn.textContent = T.sending;
 
     try {
       const response = await fetch(FORM_ENDPOINT, {
@@ -135,19 +153,17 @@ function initContactForm() {
         form.reset();
         form.hidden = true;
         statusEl.hidden = false;
-        statusEl.textContent =
-          'Thank you. We received your request. A MOKBU investigator will reply within 24 hours.';
+        statusEl.textContent = T.success;
         statusEl.focus();
       } else {
         throw new Error('submission failed');
       }
     } catch (err) {
       statusEl.hidden = false;
-      statusEl.textContent =
-        'Something went wrong sending your request. Please try again, or reach us on Session or LinkedIn.';
+      statusEl.textContent = T.error;
     } finally {
       submitBtn.disabled = false;
-      submitBtn.textContent = 'SEND REQUEST';
+      submitBtn.textContent = T.send;
     }
   });
 }
@@ -162,21 +178,22 @@ function initTickerToggle() {
   btn.addEventListener('click', () => {
     const paused = btn.getAttribute('aria-pressed') === 'true';
     btn.setAttribute('aria-pressed', String(!paused));
-    btn.setAttribute('aria-label', paused ? 'Pause scrolling ticker' : 'Play scrolling ticker');
+    btn.setAttribute('aria-label', paused ? T.pause : T.play);
     track.classList.toggle('paused', !paused);
   });
 }
 
 /* ---------------------------------------------------------------------------
    Session ID — not present in the page source; assembled only when the visitor
-   clicks "Show Session ID". 
+   clicks "Show Session ID". Replace the two strings below with the real ID
+   split anywhere (the join is what matters).
 --------------------------------------------------------------------------- */
 function initSessionReveal() {
   const btn = document.getElementById('session-reveal');
   const line = document.getElementById('session-line');
   if (!btn || !line) return;
 
-  const PARTS = ['05f16d8cae35b526223193a728aedc', '2a7685997a2347e07340957ef1f395bfa779'];
+  const PARTS = ['05REPLACE_FIRST_HALF', 'REPLACE_SECOND_HALF'];
 
   btn.addEventListener('click', () => {
     const id = PARTS.join('');
@@ -189,18 +206,18 @@ function initSessionReveal() {
     const copy = document.createElement('button');
     copy.type = 'button';
     copy.className = 'ml-3 font-mono text-sm font-medium uppercase tracking-[1.4px] text-signal underline underline-offset-4 hover:text-paper';
-    copy.textContent = 'Copy';
+    copy.textContent = T.copy;
     copy.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(id);
-        copy.textContent = 'Copied';
+        copy.textContent = T.copied;
       } catch (e) {
         const range = document.createRange();
         range.selectNodeContents(code);
         const sel = window.getSelection();
         sel.removeAllRanges();
         sel.addRange(range);
-        copy.textContent = 'Press Ctrl+C';
+        copy.textContent = T.pressCopy;
       }
     });
 
