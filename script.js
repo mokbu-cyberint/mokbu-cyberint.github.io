@@ -27,6 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initTickerToggle();
   initSessionReveal();
   initContactForm();
+  initAnalytics();
 });
 
 /* ---------------------------------------------------------------------------
@@ -84,7 +85,7 @@ function initContactForm() {
   const form = document.getElementById('contact-form');
   if (!form) return;
 
-  const FORM_ENDPOINT = 'https://formspree.io/f/REPLACE_WITH_FORM_ID';
+  const FORM_ENDPOINT = 'https://formspree.io/f/mgaydeej';
 
   const statusEl = document.getElementById('form-status');
   const submitBtn = document.getElementById('form-submit');
@@ -185,15 +186,15 @@ function initTickerToggle() {
 
 /* ---------------------------------------------------------------------------
    Session ID — not present in the page source; assembled only when the visitor
-   clicks "Show Session ID". Replace the two strings below with the real ID
-   split anywhere (the join is what matters).
+   clicks "Show Session ID". The ID is stored in two pieces; only their join
+   matters.
 --------------------------------------------------------------------------- */
 function initSessionReveal() {
   const btn = document.getElementById('session-reveal');
   const line = document.getElementById('session-line');
   if (!btn || !line) return;
 
-  const PARTS = ['05REPLACE_FIRST_HALF', 'REPLACE_SECOND_HALF'];
+  const PARTS = ['05f16d8cae35b526223193a728aedc2a7', '685997a2347e07340957ef1f395bfa779'];
 
   btn.addEventListener('click', () => {
     const id = PARTS.join('');
@@ -223,4 +224,23 @@ function initSessionReveal() {
 
     line.append(code, copy);
   });
+}
+
+
+/* ---------------------------------------------------------------------------
+   Cloudflare Web Analytics (cookie-free, no fingerprinting).
+   Paste the token from Cloudflare -> Analytics & Logs -> Web Analytics ->
+   mokbu.tech -> "Manage site" (the token is public by design, not a secret).
+   While CF_TOKEN is empty nothing is loaded. Use only this manual snippet:
+   keep Cloudflare's automatic injection OFF so visits are not counted twice.
+--------------------------------------------------------------------------- */
+function initAnalytics() {
+  const CF_TOKEN = '';
+  if (!CF_TOKEN) return;
+  if (navigator.doNotTrack === '1') return;
+  const s = document.createElement('script');
+  s.defer = true;
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.setAttribute('data-cf-beacon', JSON.stringify({ token: CF_TOKEN }));
+  document.head.appendChild(s);
 }

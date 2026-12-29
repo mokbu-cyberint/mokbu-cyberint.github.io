@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mokbu.tech/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mokbu.tech/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mokbu.tech/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mokbu.tech/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mokbu.tech/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mokbu.tech/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mokbu.tech/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mokbu.tech/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mokbu.tech/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mokbu.tech/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mokbu.tech/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mokbu.tech/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mokbu.tech/es/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mokbu.tech/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mokbu.tech/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mokbu.tech/privacy/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mokbu.tech/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mokbu.tech/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mokbu.tech/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mokbu.tech/terms/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mokbu.tech/es/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mokbu.tech/terms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mokbu.tech/es/terms/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mokbu.tech/terms/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mokbu.tech/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mokbu.tech/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mokbu.tech/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mokbu.tech/guides/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+  <url>
+    <loc>https://mokbu.tech/es/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mokbu.tech/guides/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mokbu.tech/es/guides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mokbu.tech/guides/"/>
+    <lastmod>2026-12-29</lastmod>
+  </url>
+</urlset>

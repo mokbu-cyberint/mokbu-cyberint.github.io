@@ -120,11 +120,7 @@ textarea:focus-visible,
 }
 
 /* ---------- Legal pages (Privacy / Terms) ---------- */
-.legal-body p,
-.legal-body li {
-  text-align: justify;
-  hyphens: auto;
-}
+
 .legal-body h2 {
   font-family: 'Barlow', sans-serif;
   font-weight: 700;
@@ -165,12 +161,20 @@ textarea:focus-visible,
 }
 
 /* ---------- Justified, hyphenated body copy (matches design: hyphens-auto + text-justify) ---------- */
-.just {
+.just,
+main :is(p, li, td):not(.font-mono):not(.no-just):not(.form-field-error):not([class*="text-center"]):not([class*="text-right"]),
+footer p:not(.font-mono):not([class*="text-center"]) {
   text-align: justify;
+  text-justify: inter-word;
   hyphens: auto;
   -webkit-hyphens: auto;
   text-wrap: pretty;
+  /* hyphenate only long words, never leave fewer than 3 letters on either side */
+  hyphenate-limit-chars: 8 3 3;
+  overflow-wrap: break-word;
 }
+/* table cells stay ragged: narrow columns justify badly */
+main td, main th { text-align: left !important; hyphens: manual; }
 
 /* ---------- Ticker pause control ---------- */
 #ticker-toggle[aria-pressed="true"] .ticker-icon-pause { display: none; }
