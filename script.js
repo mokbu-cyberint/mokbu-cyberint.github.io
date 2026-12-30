@@ -235,7 +235,7 @@ function initSessionReveal() {
    keep Cloudflare's automatic injection OFF so visits are not counted twice.
 --------------------------------------------------------------------------- */
 function initAnalytics() {
-  const CF_TOKEN = '';
+  const CF_TOKEN = 'bac01d0877804f16a802f3f37f8cb579';
   if (!CF_TOKEN) return;
   if (navigator.doNotTrack === '1') return;
   const s = document.createElement('script');
